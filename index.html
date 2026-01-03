@@ -1,0 +1,3690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>i人社会化指南 - 聪明说话的小课堂</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+QingKe+HuangYou&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+        
+        :root {
+            --primary: #FF9AA2; /* 柔和粉色 */
+            --secondary: #A9E4D7; /* 薄荷绿 */
+            --accent: #FFDAC1; /* 桃橙色 */
+            --light: #FFF9F3; /* 奶油白 */
+            --dark: #6B5B95; /* 柔和紫 */
+            --success: #B5EAD7; /* 浅绿 */
+            --warning: #FFD8B1; /* 浅橙 */
+            --info: #C7CEEA; /* 淡紫蓝 */
+            --shadow: rgba(255, 154, 162, 0.2); /* 粉色阴影 */
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            background: linear-gradient(135deg, #FFE6E6 0%, #E2F0FF 100%);
+            color: #5D5D7A;
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ff9aa2' fill-opacity='0.1' fill-rule='evenodd'/%3E%3C/svg%3E");
+            opacity: 0.7;
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        /* 装饰元素 */
+        .decoration {
+            position: absolute;
+            z-index: -1;
+        }
+        
+        .decoration-1 {
+            top: -20px;
+            left: -30px;
+            width: 150px;
+            height: 150px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            opacity: 0.3;
+        }
+        
+        .decoration-2 {
+            bottom: 100px;
+            right: -30px;
+            width: 120px;
+            height: 120px;
+            background-color: var(--secondary);
+            border-radius: 50%;
+            opacity: 0.3;
+        }
+        
+        /* 头部样式 */
+        .header {
+            text-align: center;
+            padding: 30px;
+            margin-bottom: 30px;
+            position: relative;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 30px;
+            box-shadow: 0 15px 35px var(--shadow);
+            border: 8px solid white;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+        }
+        
+        h1 {
+            font-family: 'Ma Shan Zheng', cursive;
+            color: var(--dark);
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 0px rgba(255, 255, 255, 0.8);
+            position: relative;
+            display: inline-block;
+        }
+        
+        h1::after {
+            content: "✨";
+            position: absolute;
+            right: -50px;
+            top: 10px;
+            font-size: 2rem;
+            animation: sparkle 2s infinite;
+        }
+        
+        h1::before {
+            content: "💬";
+            position: absolute;
+            left: -50px;
+            top: 10px;
+            font-size: 2rem;
+        }
+        
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.7; transform: scale(1.2); }
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            color: #7A7A9E;
+            max-width: 700px;
+            margin: 0 auto 20px;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+        
+        .intro-box {
+            background-color: var(--light);
+            padding: 25px;
+            border-radius: 25px;
+            margin: 25px auto;
+            max-width: 800px;
+            border: 4px dashed var(--accent);
+            font-size: 1.1rem;
+            position: relative;
+        }
+        
+        .intro-box::before {
+            content: "💡";
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            background-color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            border: 3px solid var(--accent);
+        }
+        
+        .intro-text {
+            margin-left: 20px;
+        }
+        
+        .first-person {
+            color: var(--dark);
+            font-weight: 600;
+        }
+        
+        /* 进度条 */
+        .progress-container {
+            margin: 30px auto;
+            width: 90%;
+            max-width: 700px;
+        }
+        
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            color: var(--dark);
+            font-weight: 600;
+        }
+        
+        .progress-bar-bg {
+            height: 25px;
+            background-color: #F0F0F0;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: inset 0 3px 8px rgba(0,0,0,0.1);
+            border: 3px solid white;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            width: 0%;
+            border-radius: 15px;
+            transition: width 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .progress-bar::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            animation: shine 2s infinite;
+        }
+        
+        @keyframes shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        
+        /* 题目卡片 */
+        .question-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 35px;
+            margin-bottom: 35px;
+            box-shadow: 0 20px 40px var(--shadow);
+            border: 8px solid white;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .question-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(255, 154, 162, 0.3);
+        }
+        
+        .question-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 15px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+        }
+        
+        .question-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .question-number {
+            background-color: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            box-shadow: 0 6px 0 #E87BA4;
+        }
+        
+        .category-badge {
+            background-color: var(--secondary);
+            color: var(--dark);
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            box-shadow: 0 5px 0 #8FD3C7;
+        }
+        
+        .question-text {
+            font-size: 1.5rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+            color: var(--dark);
+            font-weight: 600;
+            background-color: var(--light);
+            padding: 25px;
+            border-radius: 20px;
+            border-left: 8px solid var(--accent);
+            position: relative;
+        }
+        
+        .question-text::before {
+            content: "🤔";
+            position: absolute;
+            top: -20px;
+            left: -15px;
+            font-size: 2rem;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid var(--accent);
+        }
+        
+        /* 选项样式 */
+        .options-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .option {
+            background-color: #F8F8F8;
+            border: 4px solid #E8E8E8;
+            border-radius: 20px;
+            padding: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            padding-left: 70px;
+            display: flex;
+            align-items: center;
+            min-height: 100px;
+        }
+        
+        .option:hover {
+            background-color: white;
+            border-color: var(--info);
+            transform: translateY(-5px) scale(1.01);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .option.selected {
+            background-color: var(--light);
+            border-color: var(--primary);
+            box-shadow: 0 10px 25px rgba(255, 154, 162, 0.2);
+            animation: pulse 0.5s ease;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        
+        .option-label {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: #E8E8E8;
+            color: #888;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.3rem;
+            transition: all 0.3s ease;
+        }
+        
+        .option.selected .option-label {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-50%) scale(1.1);
+            box-shadow: 0 5px 15px rgba(255, 154, 162, 0.4);
+        }
+        
+        .option-text {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            color: #5D5D7A;
+        }
+        
+        /* 解析部分 */
+        .explanation {
+            background-color: var(--light);
+            border-radius: 25px;
+            padding: 30px;
+            margin-top: 25px;
+            border-left: 10px solid var(--success);
+            display: none;
+            animation: fadeIn 0.5s ease;
+            position: relative;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .explanation::before {
+            content: "💡";
+            position: absolute;
+            top: -25px;
+            left: 20px;
+            background-color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            border: 4px solid var(--success);
+            z-index: 1;
+        }
+        
+        .explanation-title {
+            color: var(--dark);
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-weight: 700;
+        }
+        
+        .explanation-title i {
+            color: var(--primary);
+        }
+        
+        .explanation-content {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            color: #5D5D7A;
+            margin-bottom: 20px;
+            padding-left: 10px;
+        }
+        
+        .first-person-explanation {
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 3px dashed var(--accent);
+            position: relative;
+        }
+        
+        .first-person-explanation::before {
+            content: "👤";
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background-color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            border: 2px solid var(--accent);
+        }
+        
+        .first-person-text {
+            font-size: 1.2rem;
+            color: var(--dark);
+            font-weight: 500;
+            margin-left: 20px;
+        }
+        
+        .emoji-hint {
+            display: inline-block;
+            margin: 0 5px;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        .tips-box {
+            background-color: var(--warning);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+            border-left: 8px solid #FFB347;
+            font-size: 1.1rem;
+            color: #7A5D00;
+            position: relative;
+        }
+        
+        .tips-box::before {
+            content: "💎";
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background-color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            border: 2px solid #FFB347;
+        }
+        
+        /* 导航按钮 */
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 3px dashed var(--accent);
+        }
+        
+        .btn {
+            padding: 18px 35px;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 8px 0 rgba(0,0,0,0.1);
+        }
+        
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 0 rgba(0,0,0,0.1);
+        }
+        
+        .btn:active {
+            transform: translateY(0);
+            box-shadow: 0 4px 0 rgba(0,0,0,0.1);
+        }
+        
+        .btn-prev {
+            background-color: var(--info);
+            color: var(--dark);
+        }
+        
+        .btn-next {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+        
+        .btn-finish {
+            background: linear-gradient(135deg, #FF9AA2, #FFB7B2);
+            color: white;
+        }
+        
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: 0 8px 0 rgba(0,0,0,0.1);
+        }
+        
+        /* 毕业页面 */
+        .graduation-container {
+            display: none;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 20px 40px var(--shadow);
+            border: 8px solid white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .graduation-container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 15px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent), var(--success));
+        }
+        
+        .graduation-header {
+            text-align: center;
+            padding: 30px 0;
+        }
+        
+        .graduation-title {
+            font-family: 'Ma Shan Zheng', cursive;
+            color: var(--dark);
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 0px rgba(255, 255, 255, 0.8);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .graduation-title::after {
+            content: "🎉";
+            position: absolute;
+            right: -60px;
+            top: 0;
+            font-size: 2.5rem;
+        }
+        
+        .graduation-title::before {
+            content: "🏆";
+            position: absolute;
+            left: -60px;
+            top: 0;
+            font-size: 2.5rem;
+        }
+        
+        .graduation-subtitle {
+            font-size: 1.4rem;
+            color: #7A7A9E;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        
+        .celebration-icon {
+            font-size: 5rem;
+            margin: 30px 0;
+            animation: float 3s ease-in-out infinite;
+            color: var(--primary);
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            h1, .graduation-title {
+                font-size: 2.5rem;
+            }
+            
+            .question-text {
+                font-size: 1.3rem;
+                padding: 20px;
+            }
+            
+            .option {
+                padding: 20px;
+                padding-left: 60px;
+                min-height: 80px;
+            }
+            
+            .option-text {
+                font-size: 1.1rem;
+            }
+            
+            .navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+        
+        /* 浮动元素动画 */
+        .float-element {
+            position: absolute;
+            z-index: -1;
+            font-size: 2rem;
+            opacity: 0.2;
+            animation: float-around 20s infinite linear;
+        }
+        
+        @keyframes float-around {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(50px, 50px) rotate(90deg); }
+            50% { transform: translate(0, 100px) rotate(180deg); }
+            75% { transform: translate(-50px, 50px) rotate(270deg); }
+            100% { transform: translate(0, 0) rotate(360deg); }
+        }
+        
+        .float-1 { top: 10%; left: 5%; animation-delay: 0s; }
+        .float-2 { top: 20%; right: 10%; animation-delay: -5s; }
+        .float-3 { bottom: 30%; left: 15%; animation-delay: -10s; }
+        .float-4 { bottom: 10%; right: 20%; animation-delay: -15s; }
+        
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #888;
+            font-size: 1rem;
+            margin-top: 50px;
+            border-top: 3px dashed var(--accent);
+        }
+        
+        .footer p {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- 浮动装饰元素 -->
+    <div class="float-element float-1">💬</div>
+    <div class="float-element float-2">😊</div>
+    <div class="float-element float-3">🤝</div>
+    <div class="float-element float-4">✨</div>
+    
+    <div class="container">
+        <!-- 装饰元素 -->
+        <div class="decoration decoration-1"></div>
+        <div class="decoration decoration-2"></div>
+        
+        <!-- 头部 -->
+        <div class="header">
+            <h1>i人的社交课堂</h1>
+            <p class="subtitle">专为i人量身定制，80个真实场景教你聪明开口，不再做社交小透明！</p>
+            
+            <div class="intro-box">
+                <div class="intro-text">
+                    <p><span class="first-person">我自己总结的经验：</span> 其实我们i人不是不会说话，只是还没找到最适合自己的表达方式。这个指南里每个场景都提供了<span class="first-person">我自己用过觉得好用</span>的几种说法，你可以试试哪种最适合你的风格。</p>
+                    <p style="margin-top: 10px;"><span class="first-person">我的建议是：</span> 不用强迫自己变成e人，找到让自己舒服的说话方式最重要！</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 进度条 -->
+        <div class="progress-container">
+            <div class="progress-info">
+                <span>学习进度</span>
+                <span id="progress-text">0/80</span>
+            </div>
+            <div class="progress-bar-bg">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </div>
+        
+        <!-- 题目卡片 -->
+        <div class="question-card" id="question-card">
+            <div class="question-header">
+                <div class="question-number" id="question-number">1</div>
+                <div class="category-badge" id="category-badge">心态建设</div>
+            </div>
+            
+            <div class="question-text" id="question-text">当你参加聚会感到极度不适时，大脑告诉你'我想回家'，此时应该如何调整心态？</div>
+            
+            <div class="options-container" id="options-container">
+                <!-- 选项会由JavaScript动态生成 -->
+            </div>
+            
+            <!-- 解析部分 -->
+            <div class="explanation" id="explanation">
+                <div class="explanation-title">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>情商小课堂</span>
+                </div>
+                
+                <div class="explanation-content" id="explanation-content">
+                    <!-- 解析内容会由JavaScript动态生成 -->
+                </div>
+                
+                <div class="first-person-explanation">
+                    <div class="first-person-text" id="first-person-explanation">
+                        <!-- 第一人称解释会由JavaScript动态生成 -->
+                    </div>
+                </div>
+                
+                <div class="tips-box" id="tips-box">
+                    <!-- 小贴士会由JavaScript动态生成 -->
+                </div>
+            </div>
+            
+            <!-- 导航按钮 -->
+            <div class="navigation">
+                <button class="btn btn-prev" id="prev-btn" disabled>
+                    <i class="fas fa-arrow-left"></i>
+                    上一题
+                </button>
+                <button class="btn btn-next" id="next-btn" disabled>
+                    下一题
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- 毕业页面 -->
+        <div class="graduation-container" id="graduation-container">
+            <div class="graduation-header">
+                <h2 class="graduation-title">恭喜毕业！</h2>
+                <p class="graduation-subtitle">你已经学完了80个场景的说话技巧，现在可以进入实战演练场，检验自己的学习成果啦！</p>
+                <div class="celebration-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+            </div>
+            
+            <!-- 毕业页面内容会由JavaScript动态生成 -->
+            <div id="graduation-content"></div>
+        </div>
+        
+        <!-- 页脚 -->
+        <div class="footer">
+            <p> 专为i人打造的说话学习工具</p>
+            <p>记住：你不需要变得外向，只需要找到适合自己的表达方式 <span class="emoji-hint">✨</span></p>
+        </div>
+    </div>
+
+    <script>
+        // 80个场景数据 - 基于《i人社会化攻略2.0.pdf》
+        // 由于字符限制，这里先包含前15个场景作为示例
+        // 完整80个场景将在后续部分提供
+        
+        const scenarios = [
+            {
+                id: 1,
+                category: "心态建设",
+                question: "当你参加聚会感到极度不适时，大脑告诉你'我想回家'，此时应该如何调整心态？",
+                options: [
+                    {
+                        text: "告诉自己'再坚持15分钟，然后可以找个借口离开'，把社交当成限时挑战。",
+                        explanation: "设定具体时间限制能有效降低焦虑感，心理学上的'隧道视野效应'：知道终点在哪里会让人更有耐力。",
+                        firstPerson: "我自己会在心里设定一个具体时间，比如'9:30准时离开'，这样在社交时反而能放松一些。",
+                        tips: "💡 社交前预设'逃生计划'能大幅降低焦虑，i人必备心理技巧。"
+                    },
+                    {
+                        text: "找一个相对安静的角落，边观察他人边调整呼吸，把注意力从'我表现如何'转移到'他们在聊什么'。",
+                        explanation: '通过"观察者模式"降低自我关注度，社交焦虑往往源于过度关注自身表现。',
+                        firstPerson: "我经常在聚会上假装自己是人类学家，观察他人互动，这样既参与了又不会太累。",
+                        tips: "💡 i人的观察力是优势，把自己当成社交场合的研究者而非表演者。"
+                    },
+                    {
+                        text: "直接告诉主人身体不太舒服，礼貌告别离开。尊重自己的感受比勉强留下更重要。",
+                        explanation: "合理表达自己的需求是一种成熟的表现。真正的朋友会理解，不是所有人都要变成社交达人。",
+                        firstPerson: "如果实在撑不住，我会诚实地告诉主人'我有点头痛'，然后礼貌离开。不必每次都硬撑。",
+                        tips: "💡 学会'战略性撤退'也是社交智慧，保护自己的能量比强行社交更重要。"
+                    },
+                    {
+                        text: "寻找同样看起来不太适应的人，主动和TA聊天。两个i人在一起反而更容易放松。",
+                        explanation: "同类相吸原理。i人之间往往有更好的共鸣和更低的社交压力，能够建立更舒适的连接。",
+                        firstPerson: "我会观察有没有看起来也手足无措的人，主动过去聊几句，通常对方会感激你打破了尴尬。",
+                        tips: "💡 i人之间的社交往往质量更高，寻找同类是建立深度关系的好方法。"
+                    }
+                ]
+            },
+            {
+                id: 2,
+                category: "心态建设",
+                question: "在社交场合不小心说错话，事后反复回想觉得尴尬，应该如何停止这种内耗？",
+                options: [
+                    {
+                        text: "提醒自己'别人其实没那么关注我'，运用'聚光灯效应'的反向思维。",
+                        explanation: "心理学上的'聚光灯效应'：人们往往高估他人对自己的关注度。其实别人都在关注自己，没那么多精力记住你的小失误。",
+                        firstPerson: "我会告诉自己：'除了我，没人记得我刚才说了什么'，这样想真的能很快释怀。",
+                        tips: "💡 记住这句魔法口诀：'你不尴尬，尴尬的就是别人'。"
+                    },
+                    {
+                        text: "给自己设定'复盘时限'：允许自己复盘5分钟，然后强制转移注意力做其他事。",
+                        explanation: "限定内耗时间能防止思维陷入无限循环。心理学建议：给自己设定具体时间处理负面情绪，然后主动切换。",
+                        firstPerson: "我给自己定了个规矩：社交失误只允许想10分钟，时间一到就听音乐或运动转移注意力。",
+                        tips: "💡 设置'情绪垃圾桶时间'，定期清空，不要让内耗占用你的宝贵精力。"
+                    },
+                    {
+                        text: "把失误当成学习素材：'这次学到了什么？下次怎么改进？' 把负面情绪转化为成长动力。",
+                        explanation: "认知重构技巧：将'失败'重新定义为'学习机会'，能够显著降低焦虑并促进成长。",
+                        firstPerson: "我现在会把社交失误记下来，分析原因和改进方法，这样失误就变成了进步的阶梯。",
+                        tips: "💡 把社交当成技能练习场，每一次'失误'都是宝贵的练习数据。"
+                    },
+                    {
+                        text: "告诉自己'完美社交不存在'，连最外向的人也会说错话。接纳自己的不完美。",
+                        explanation: "接受'足够好'而非'完美'的社交标准。心理学研究表明，完美主义是社交焦虑的重要根源。",
+                        firstPerson: "我慢慢接受了没有人是社交完美的，e人也会说错话，这样想压力就小多了。",
+                        tips: "💡 社交的目标是连接，不是表演。真实的些许笨拙往往比完美的伪装更打动人。"
+                    }
+                ]
+            },
+            {
+                id: 3,
+                category: "基础社交",
+                question: "在路上遇到不太熟的同学/同事，对方已经看到你，应该如何打招呼避免尴尬？",
+                options: [
+                    {
+                        text: "主动微笑挥手，简单说'嗨，去吃饭/上课吗？' 然后自然告别。",
+                        explanation: "主动打招呼+简单寒暄是标准流程。问一个简单问题能让对话自然流动，然后礼貌结束。",
+                        firstPerson: "我养成了一看到熟人就先微笑的习惯，哪怕只是简单说句'嗨'也比躲开要好。",
+                        tips: "💡 简单的'微笑+称呼+简单问题'公式适用于90%的偶遇场景。"
+                    },
+                    {
+                        text: "点头微笑，配合适当的手势，如果对方没主动聊的意思就自然走开。",
+                        explanation: "非语言交流有时比语言更轻松。微笑点头已经传达了友好，给双方都留出了选择空间。",
+                        firstPerson: "有时候我就点头微笑一下，如果对方想聊会主动开口，不想聊也不会尴尬。",
+                        tips: "💡 肢体语言比话语更不容易出错，微笑是通用社交货币。"
+                    },
+                    {
+                        text: "提前准备好几个万能话题：'最近忙吗？''最近天气真不错'，遇到时自然抛出。",
+                        explanation: "提前准备'社交脚本'能降低即时反应压力。准备2-3个安全话题，需要时直接调用。",
+                        firstPerson: "我手机备忘录里有'偶遇话题库'，包括天气、最近热点、简单问候等，真的很有用！",
+                        tips: "💡 建立你的'社交话术库'，像背单词一样积累常用表达。"
+                    },
+                    {
+                        text: "如果实在紧张，假装看手机稍等几秒，等对方先走过，避免正面相遇。",
+                        explanation: "有时战略性回避比强迫社交更好。给双方都留出空间，避免不必要的压力。",
+                        firstPerson: "特别累的时候我会用这招，给自己一点喘息空间，社交不必每次都满分。",
+                        tips: "💡 偶尔'逃避'是正常的自我保护，不必为此感到愧疚。"
+                    }
+                ]
+            },
+            {
+                id: 4,
+                category: "基础社交",
+                question: "朋友分享了一件开心的事，你想表达祝贺但觉得只说'恭喜'太单调，应该怎么说？",
+                options: [
+                    {
+                        text: "具体描述对方的努力：'太棒了！我知道你为这个项目付出了很多，看到你成功真为你高兴！'",
+                        explanation: "具体化赞美比泛泛而谈更有力量。提到对方的努力会让祝贺显得真诚且观察细致。",
+                        firstPerson: "我会尽量回忆对方为这件事做过什么，提到具体细节，这样祝贺会显得特别真诚。",
+                        tips: "💡 祝贺公式：表达喜悦 + 提及对方努力 + 再次强调你为TA高兴"
+                    },
+                    {
+                        text: "把对方的成就和自己的感受连接：'听到这个消息我比自己成功还开心！你值得这一切。'",
+                        explanation: "将对方的喜悦与自己的情感连接，能强化关系纽带。表达'我为你感到骄傲'比简单祝贺更亲密。",
+                        firstPerson: "对好朋友我会说'我太为你骄傲了'，这种表达能让对方感受到真正的支持。",
+                        tips: "💡 用'我感到...因为...'的句式，让你的祝贺充满情感温度。"
+                    },
+                    {
+                        text: "提出庆祝建议：'这必须庆祝一下！周末有空吗？我请你吃饭，好好聊聊你的成功经验。'",
+                        explanation: "将语言祝贺转化为行动庆祝，关系能更进一步。主动邀约显示你真心想分享喜悦。",
+                        firstPerson: "对于特别重要的成就，我会主动提议庆祝，这样祝贺就从语言升级为行动了。",
+                        tips: "💡 行动祝贺 > 语言祝贺，提议具体庆祝方式能让关系快速升温。"
+                    },
+                    {
+                        text: "询问成功细节，展现真正兴趣：'太厉害了！能跟我分享一下你是怎么做到的吗？'",
+                        explanation: "对成功过程的好奇是最好的赞美。人们喜欢谈论自己的成就，你的提问给了对方展示的机会。",
+                        firstPerson: "我特别喜欢问'你是怎么做到的'，对方通常会很高兴地分享，对话自然就深入了。",
+                        tips: "💡 提出开放式问题，让对方成为对话的主角，这是最高级的社交技巧。"
+                    }
+                ]
+            },
+            {
+                id: 5,
+                category: "职场沟通",
+                question: "领导临时给你加急任务，但你手头工作已经超负荷，应该如何回应？",
+                options: [
+                    {
+                        text: "先接受任务，然后清晰说明现状：'好的领导，我手头有A、B、C三个任务，您看哪个优先级可以调整？'",
+                        explanation: "先肯定再说明困难，给领导决策空间。清晰列出当前任务，让领导了解你的工作量。",
+                        firstPerson: "我学会先说'好的'，然后立刻说明我现在的任务情况，让领导来做优先级判断。",
+                        tips: "💡 职场沟通黄金法则：先接球，再说明接球难度，把决策权交还给领导。"
+                    },
+                    {
+                        text: "询问任务紧急程度：'这个任务最晚什么时候需要？我可以调整现有工作安排来优先处理。'",
+                        explanation: "用提问了解真实需求，同时表达配合意愿。明确deadline能帮助你合理规划时间。",
+                        firstPerson: "我会先问清楚截止时间，这样我就能判断是否需要加班或者调整其他工作。",
+                        tips: "💡 职场中'截止时间'比'任务内容'更重要，先明确时间再安排工作。"
+                    },
+                    {
+                        text: "提出资源请求：'这个任务我一个人完成时间紧张，可以请小张协助我吗？'",
+                        explanation: "合理请求资源是职业成熟的表现。明确需要什么帮助，让领导知道如何支持你。",
+                        firstPerson: "如果任务确实太重，我会直接说需要谁协助，领导通常都会支持。",
+                        tips: "💡 敢于请求帮助是职场重要能力，团队合作永远比个人硬扛更有效。"
+                    },
+                    {
+                        text: "给领导选择题：'我有两个方案：1. 其他任务延期 2. 这个任务简化版本先交付。您觉得哪种更好？'",
+                        explanation: "提供解决方案而非只是提出问题。给领导选择题，显示你的思考能力和解决问题的主动性。",
+                        firstPerson: "我现在习惯给领导选择题，这样既表达了我的困难，也显示了我解决问题的努力。",
+                        tips: "💡 职场高阶技巧：不要只提问题，要带着解决方案去见领导。"
+                    }
+                ]
+            },
+            {
+                id: 6,
+                category: "职场沟通",
+                question: "同事在会议上抢了你的功劳，把你做的方案说成是自己的，你应该如何应对？",
+                options: [
+                    {
+                        text: "会后私下找同事沟通：'刚才会上你提到的方案，其中数据部分是我准备的，下次我们一起汇报会更完整。'",
+                        explanation: "私下沟通避免公开冲突，用合作语气表达事实。既维护了自己的权益，又给了对方台阶。",
+                        firstPerson: "我会私下用温和的方式提醒对方，通常对方会意识到问题，下次就会注意。",
+                        tips: "💡 职场冲突处理原则：先私下，再公开；先温和，再严肃。"
+                    },
+                    {
+                        text: "在会议总结时补充：'很高兴XX介绍了我们的方案，我想补充一下其中的数据支持部分...'",
+                        explanation: "用'我们的方案'而非'我的方案'，既肯定了团队合作，又自然引入了自己的贡献。",
+                        firstPerson: "我会用'我们'而不是'我'，这样既指出了自己的贡献，又不会显得太小气。",
+                        tips: "💡 职场高阶话术：用'我们'替代'我'，既能表明贡献，又显得团队合作。"
+                    },
+                    {
+                        text: "会后向领导单独汇报：'领导，刚才会上XX提到的方案，其中的核心数据和分析是我负责的，这是详细报告。'",
+                        explanation: "向上管理的一部分就是确保领导知道你的贡献。用事实和数据说话，不指责他人。",
+                        firstPerson: "对于重要项目，我会在会后给领导发个详细的工作报告，确保我的贡献被看到。",
+                        tips: "💡 定期向领导汇报工作进展，建立'贡献可见度'，是预防抢功的最佳方法。"
+                    },
+                    {
+                        text: "下次类似工作提前建立工作痕迹：邮件抄送领导、会议纪要明确分工，预防再次发生。",
+                        explanation: "预防胜于治疗。建立清晰的工作痕迹和分工记录，从根本上杜绝抢功可能。",
+                        firstPerson: "现在我重要的项目都会通过邮件沟通，并抄送相关领导，这样就留下了明确证据。",
+                        tips: "💡 职场自我保护：重要工作一定要留痕，邮件是最好的证据保存方式。"
+                    }
+                ]
+            },
+            {
+                id: 7,
+                category: "自我保护",
+                question: "同事总是把本属于TA的工作推给你，已经严重影响你的正常工作，你应该如何拒绝？",
+                options: [
+                    {
+                        text: "明确但礼貌地拒绝：'抱歉，我现在手头有自己的工作任务要完成，可能帮不了你。'",
+                        explanation: "简洁直接的拒绝最有效。不需要过多解释，清晰表达自己的边界即可。",
+                        firstPerson: "我现在学会了简单直接地说'抱歉，我现在有自己的工作要忙'，反而最轻松。",
+                        tips: "💡 拒绝时越简短越好，解释越多对方越容易找到突破口。"
+                    },
+                    {
+                        text: "提出交换条件：'我可以帮你做这个，但能麻烦你帮我处理一下XX吗？这样我们都省时间。'",
+                        explanation: "将单方面索取转化为互利交换。让对方明白帮忙是相互的，不是理所当然。",
+                        firstPerson: "对于经常推工作的同事，我会提议交换帮助，这样对方就知道不能只索取不付出了。",
+                        tips: "💡 用'交换'代替'给予'，能有效防止被占便宜。"
+                    },
+                    {
+                        text: "引导对方自己解决：'这个问题我之前也遇到过，我是这样解决的...你可以试试。'",
+                        explanation: "提供方法而非直接帮忙。教会对方如何自己做，而不是替TA做，避免形成依赖。",
+                        firstPerson: "我会告诉对方方法，而不是直接帮忙，这样既友好又不会让自己负担过重。",
+                        tips: "💡 最高明的帮助是'授人以渔'而非'授人以鱼'。"
+                    },
+                    {
+                        text: "设置时间边界：'我最多只能帮你半小时，因为之后我有自己的任务要处理。'",
+                        explanation: "限定帮助的时长和范围。让对方知道你的帮助是有限的，不能无限占用你的时间。",
+                        firstPerson: "如果实在要帮，我会先说清楚'我只能帮20分钟'，这样对方就会抓紧时间。",
+                        tips: "💡 设定明确的帮助边界：时间、范围、程度，防止帮忙变成你的工作。"
+                    }
+                ]
+            },
+            {
+                id: 8,
+                category: "自我保护",
+                question: "有人对你进行言语攻击或阴阳怪气，例如'就你会表现''真会拍马屁'，你应该如何回应？",
+                options: [
+                    {
+                        text: "平静反问：'你这么说是什么意思？能具体说说吗？' 把解释压力还给对方。",
+                        explanation: "冷静的反问能打乱对方的攻击节奏。要求对方具体化指责，往往对方会语塞。",
+                        firstPerson: "我现在会用平静的语气反问，对方通常反而会慌张，因为这种话本来就没法具体说。",
+                        tips: "💡 应对恶意话术：不辩解，只提问，把解释责任推还给对方。"
+                    },
+                    {
+                        text: "用幽默化解：'是啊，我拍马屁的功夫还得跟你多学习呢！'",
+                        explanation: "幽默是化解攻击的利器。顺着对方的话开玩笑，既不失风度又化解了尴尬。",
+                        firstPerson: "对于不太严重的阴阳怪气，我会用幽默回应，这样气氛不会太僵。",
+                        tips: "💡 幽默回应公式：承认对方的话 + 夸张化 + 反调侃对方"
+                    },
+                    {
+                        text: "直接表达感受：'你这么说让我觉得不太舒服，建议我们专注工作本身。'",
+                        explanation: "直接但礼貌地表达感受，设定沟通边界。成熟的职场人懂得尊重彼此的沟通底线。",
+                        firstPerson: "对于越界的话，我会直接说'你这样说我不太舒服'，对方通常就会收敛。",
+                        tips: "💡 设定人际边界是自我保护的重要能力，越早设定越少受伤。"
+                    },
+                    {
+                        text: "无视并转移话题：'对了，XX项目的进展你看了吗？' 完全不回应攻击，直接谈正事。",
+                        explanation: "不接招是最强的防御。当你不给负面言论任何反应时，攻击就失去了意义。",
+                        firstPerson: "有时候最好的回应就是不回应，直接谈工作，对方会觉得没趣。",
+                        tips: "💡 对恶意言论的最高境界是：听到了，但选择不给予任何能量。"
+                    }
+                ]
+            },
+            {
+                id: 9,
+                category: "深度社交",
+                question: "想和新认识的同事/同学建立更深的朋友关系，而不仅仅是工作/学习关系，应该怎么做？",
+                options: [
+                    {
+                        text: "分享适当的个人信息：'我其实挺内向的，刚来的时候还挺紧张的。' 适当示弱能拉近距离。",
+                        explanation: "适度自我暴露能快速建立信任。分享一些个人感受或小弱点，让对方感受到你的真实。",
+                        firstPerson: "我会适当分享一些自己的小缺点或感受，这样对方会觉得我更真实可信。",
+                        tips: "💡 自我暴露的层次：从兴趣爱好 → 观点态度 → 个人经历 → 内心感受，循序渐进。"
+                    },
+                    {
+                        text: "寻找共同兴趣：'我注意到你也喜欢XX，我也超爱的！' 从共同点切入建立连接。",
+                        explanation: "共同兴趣是友谊的最佳催化剂。观察对方的兴趣点，找到共鸣话题。",
+                        firstPerson: "我会观察对方的电脑壁纸、书架、社交动态等，寻找共同兴趣点作为话题。",
+                        tips: "💡 观察细节：对方的穿着风格、手机壳、常用物品都可能暗示TA的兴趣爱好。"
+                    },
+                    {
+                        text: "主动邀约非正式场合：'周末有空吗？我知道一家不错的咖啡馆，要不要一起去？'",
+                        explanation: "从正式场合延伸到非正式场合是关系升级的关键一步。一对一的小聚比群体活动更容易深入。",
+                        firstPerson: "我会主动提议'下班后喝杯咖啡'或'周末看个展览'，从工作关系延伸到生活关系。",
+                        tips: "💡 关系升级公式：工作场合交流 → 非正式场合见面 → 分享个人生活 → 建立信任连接"
+                    },
+                    {
+                        text: "给予真诚的帮助和支持：注意到对方需要帮助时主动提供，不期待立即回报。",
+                        explanation: "无条件的善意最能打动人心。在对方真正需要时提供帮助，比刻意讨好更有意义。",
+                        firstPerson: "我会注意对方是否遇到困难，在TA需要时提供力所能及的帮助，不刻意不张扬。",
+                        tips: "💡 最好的交友方式是：做别人的朋友，而不是寻找朋友。"
+                    }
+                ]
+            },
+            {
+                id: 10,
+                category: "深度社交",
+                question: "朋友向你倾诉感情问题，情绪非常低落，你不太懂感情问题但想安慰TA，应该怎么说？",
+                options: [
+                    {
+                        text: "专注倾听，不急于给建议：'我在这里陪着你，你想说多少就说多少。'",
+                        explanation: "很多时候倾诉者需要的不是解决方案，而是被听见和理解。安静的陪伴比盲目建议更有力量。",
+                        firstPerson: "我现在学会了先倾听，不急着给建议，因为对方可能只是想发泄情绪。",
+                        tips: "💡 有效安慰公式：倾听 > 理解 > 共鸣 > 建议（如果需要的话）"
+                    },
+                    {
+                        text: "承认情绪的合理性：'遇到这种事肯定会很难过，换作是我也会这样。'",
+                        explanation: "验证对方的感受能让TA感到被理解。告诉TA'你的感受是正常的'，能减轻孤独感。",
+                        firstPerson: "我会先肯定对方的情绪，说'你感到难过是完全可以理解的'，这样对方会感觉好受些。",
+                        tips: "💡 安慰的关键不是解决问题，而是让对方的情绪被看见和承认。"
+                    },
+                    {
+                        text: "表达无条件的支持：'无论你做什么决定，我都会支持你。'",
+                        explanation: "提供安全感比提供答案更重要。让对方知道无论TA选择什么，都有你这个后盾。",
+                        firstPerson: "对好朋友，我会明确说'我永远站在你这边'，这种无条件的支持最珍贵。",
+                        tips: "💡 真正的朋友不评判你的选择，只支持你的决定。"
+                    },
+                    {
+                        text: "询问而非指导：'你觉得现在最重要的是什么？' '你希望我怎么帮助你？'",
+                        explanation: "把主动权交还给对方。询问对方的想法和需求，比直接给建议更尊重对方。",
+                        firstPerson: "我会问对方'你希望我怎么做能让你感觉好一点？'，这样能提供真正有用的支持。",
+                        tips: "💡 帮助他人的最高境界是：赋能对方自己解决问题，而不是替TA解决问题。"
+                    }
+                ]
+            },
+            {
+                id: 11,
+                category: "特殊场合",
+                question: "第一次参加正式饭局，你不知道该怎么敬酒，应该说些什么？",
+                options: [
+                    {
+                        text: "简单真诚版：'我是XX部门的XX，很荣幸能和大家一起吃饭，我敬大家一杯！'",
+                        explanation: "对于新人来说，简洁真诚比华丽辞藻更安全。自我介绍+表达荣幸+敬酒，标准流程不会出错。",
+                        firstPerson: "作为i人，我会准备这样简单的敬酒词，既表达了敬意又不会压力太大。",
+                        tips: "💡 新人敬酒万能公式：自我介绍 + 表达荣幸/感谢 + 敬酒动作"
+                    },
+                    {
+                        text: "观察学习版：先观察别人怎么敬酒，学习他们的用词和顺序，然后模仿。",
+                        explanation: "当不确定规则时，观察和模仿是最安全的学习方式。注意敬酒顺序、用词、酒杯高度等细节。",
+                        firstPerson: "我第一次参加饭局时基本不说话，就观察别人怎么做，学到了很多。",
+                        tips: "💡 社交场合的观察力是i人的天然优势，善用这个优势能让你学习更快。"
+                    },
+                    {
+                        text: "提前准备版：在家准备几句敬酒词练习，根据对方身份调整：对领导、对同事、对长辈各有不同。",
+                        explanation: "提前准备能大幅降低临场压力。准备3-4个版本的敬酒词，根据场合选择使用。",
+                        firstPerson: "我会提前写好几个版本的敬酒词在手机备忘录里，需要时看一眼。",
+                        tips: "💡 建立你的'敬酒语料库'：感谢版、祝福版、简单版、正式版。"
+                    },
+                    {
+                        text: "以茶代酒版：'我不太会喝酒，以茶代酒敬您，心意都是一样的！'",
+                        explanation: "不喝酒完全可以。真诚说明情况，用饮料代替，重要的是表达敬意而非喝酒本身。",
+                        firstPerson: "我从不喝酒，但会用茶或饮料敬酒，关键是要真诚地表达尊重。",
+                        tips: "💡 敬酒的核心是表达尊重，不是喝酒。真诚的态度比酒精更重要。"
+                    }
+                ]
+            },
+            {
+                id: 12,
+                category: "特殊场合",
+                question: "在微信上请教别人问题，如何表达既礼貌又不给对方太大压力？",
+                options: [
+                    {
+                        text: "结构化提问：'XX老师您好，有个问题想请教：1... 2... 3... 您方便的时候回复就好，非常感谢！'",
+                        explanation: "结构化提问让对方一目了然，节省TA的理解时间。强调'方便时回复'减轻对方压力。",
+                        firstPerson: "我会把问题整理成1、2、3点，这样对方回复起来更方便，也显得我更专业。",
+                        tips: "💡 微信请教公式：称呼+简单问候+结构化问题+表达感谢+不给时间压力"
+                    },
+                    {
+                        text: "提供背景信息：'我在做XX项目时遇到了这个问题：...已经尝试了A和B方法但没解决...'",
+                        explanation: "提供充分背景能让对方更快理解问题。说明已经尝试的方法，避免对方重复建议。",
+                        firstPerson: "我会先说明我做了什么尝试，这样对方就知道从哪个层面给我建议。",
+                        tips: "💡 高效的请教是：背景清晰 + 问题具体 + 已尝试方案 + 明确求助点"
+                    },
+                    {
+                        text: "给予选择权：'不知道您现在是否方便？如果忙的话晚点回复也完全没问题！'",
+                        explanation: "尊重对方的时间和安排。给予选择权能让对方感到舒适，更愿意帮助你。",
+                        firstPerson: "我每次请教都会说'您方便的时候回复就好'，这样对方没有压力。",
+                        tips: "💡 请教的艺术在于：让对方感到帮助你是轻松愉快的，而不是负担。"
+                    },
+                    {
+                        text: "主动提出补偿：'这个问题可能会占用您一些时间，改天请您喝咖啡当面感谢！'",
+                        explanation: "表达对对方时间价值的认可。提出适当补偿（不一定是物质）能让帮助关系更平衡。",
+                        firstPerson: "对于复杂问题，我会主动提出请对方喝咖啡或吃饭，表达我的感激。",
+                        tips: "💡 人际交往的互惠原则：接受帮助后给予适当回馈，关系才能长久。"
+                    }
+                ]
+            },
+            {
+                id: 13,
+                category: "心态建设",
+                question: "被别人夸奖时，你感到不自在只会说'没有没有'，应该如何优雅地接受赞美？",
+                options: [
+                    {
+                        text: "简单感谢并反夸：'谢谢你的夸奖！你今天的穿搭/发言也特别棒！'",
+                        explanation: "接受赞美后适当回夸，既能化解自己的尴尬，又能让对话愉快地继续。",
+                        firstPerson: "我现在会先真诚说谢谢，然后自然地夸奖对方一个点，这样对话就很顺畅。",
+                        tips: "💡 接受赞美公式：真诚感谢 + 具体化赞美内容 + 适当回夸（可选）"
+                    },
+                    {
+                        text: "分享功劳：'谢谢！主要是团队合作得好/老师指导得好。'",
+                        explanation: "将个人成就归功于团队或他人，既接受了赞美又显得谦虚大度。",
+                        firstPerson: "如果是工作上的成就，我会提到团队或领导的帮助，这样更得体。",
+                        tips: "💡 职场接受赞美技巧：提及团队、领导、运气等外部因素，保持谦逊形象。"
+                    },
+                    {
+                        text: "大方承认并分享心得：'谢谢！其实我在这方面确实花了不少时间研究...'",
+                        explanation: "承认自己的努力并简要分享，能让赞美转化为有意义的经验交流。",
+                        firstPerson: "如果对方真心感兴趣，我会简单分享我是怎么做的，这样赞美就有了实际价值。",
+                        tips: "💡 将赞美转化为深度对话：接受赞美 → 分享背后故事 → 询问对方经验"
+                    },
+                    {
+                        text: "练习直接接受：'谢谢你的夸奖，我很开心！' 然后微笑。",
+                        explanation: "最简单的往往最有效。直接表达开心，不贬低自己，是自信的表现。",
+                        firstPerson: "我现在练习直接说'谢谢，我很开心听到你这么说'，感觉越来越自然了。",
+                        tips: "💡 接受赞美是一种能力，练习直接说'谢谢'而不附加任何解释。"
+                    }
+                ]
+            },
+            {
+                id: 14,
+                category: "基础社交",
+                question: "聊天时突然冷场，两人都沉默尴尬，你应该如何打破沉默？",
+                options: [
+                    {
+                        text: "提出开放式问题：'你周末一般喜欢做什么？''最近有看什么好看的电影吗？'",
+                        explanation: "开放式问题能引导对方分享，重启对话。选择轻松、无压力的话题，让对方容易回答。",
+                        firstPerson: "我会准备几个万能开放式问题，冷场时就像抽卡片一样选一个问。",
+                        tips: "💡 冷场救急问题库：最近看的书/电影、周末计划、兴趣爱好、旅行经历、美食推荐"
+                    },
+                    {
+                        text: "分享自己的趣事：'我最近遇到一件特别有意思的事...' 用故事带动对话。",
+                        explanation: "分享个人趣事能自然引发对方共鸣或分享类似经历。故事比观点更容易引发互动。",
+                        firstPerson: "我会在平时积累一些小故事，冷场时就讲一个，通常能重新打开话题。",
+                        tips: "💡 建立你的'故事素材库'：工作趣事、生活观察、学习心得、童年回忆"
+                    },
+                    {
+                        text: "观察环境找话题：'这家店的装修风格挺特别的' '窗外那棵树开花了真好看'",
+                        explanation: "利用周围环境作为话题素材，自然且无压力。共同观察的事物容易引发共鸣。",
+                        firstPerson: "我学会观察周围环境找话题，这样话题既安全又自然，不会显得刻意。",
+                        tips: "💡 环境话题是最安全的社交话题：装修、音乐、气味、温度、装饰品等"
+                    },
+                    {
+                        text: "坦诚面对：'哈哈，突然不知道聊什么了。你最近有什么新鲜事想分享吗？'",
+                        explanation: "有时直接承认冷场反而能化解尴尬。坦诚的态度能让对方感到放松，愿意主动分享。",
+                        firstPerson: "如果实在没话题，我会笑着承认'我们好像把话题聊完了'，对方通常也会笑然后找新话题。",
+                        tips: "💡 偶尔的沉默是正常的，不必为此焦虑。承认沉默有时比强行找话题更舒服。"
+                    }
+                ]
+            },
+            {
+                id: 15,
+                category: "职场沟通",
+                question: "领导在会上问'大家有什么意见？'，全场沉默，你有不同想法但不敢说，应该怎么办？",
+                options: [
+                    {
+                        text: "用提问代替直接反对：'我有一个小疑问，如果从XX角度考虑，会不会有YY风险？'",
+                        explanation: "用提问的方式表达疑虑，比直接反对更温和。既表达了想法，又给了领导解释的空间。",
+                        firstPerson: "我会用'我有个疑问'开场，这样既表达了想法又不会显得太冒犯。",
+                        tips: "💡 表达不同意见的公式：先肯定 + 用提问表达疑虑 + 寻求指导"
+                    },
+                    {
+                        text: "私下沟通：会上先记下自己的想法，会后单独找领导：'关于上午的讨论，我有个不成熟的想法...'",
+                        explanation: "避开公开场合的压力，一对一沟通更深入。给领导充分的时间考虑你的建议。",
+                        firstPerson: "我经常在会上记下想法，会后私下和领导聊，这样能更充分表达。",
+                        tips: "💡 敏感建议最好私下提，给领导留足面子和思考时间。"
+                    },
+                    {
+                        text: "从补充角度发言：'我完全赞同刚才的方案，同时在想是否可以补充一点...'",
+                        explanation: "用'补充'而非'反对'的立场发言。先肯定现有方案，再提出建设性补充。",
+                        firstPerson: "我会先说'我同意这个方向'，然后再说'同时我有个补充想法'，这样更容易被接受。",
+                        tips: "💡 职场发言技巧：补充者比反对者更受欢迎，建设性比批判性更有价值。"
+                    },
+                    {
+                        text: "从小处开始练习：先对不太重要的问题发表简单看法，逐步建立发言自信。",
+                        explanation: "发言能力需要逐步锻炼。从低风险话题开始，逐步提高发言难度和重要性。",
+                        firstPerson: "我开始时只对很小的问题发表看法，慢慢才敢在重要问题上发言。",
+                        tips: "💡 建立发言信心就像健身：从轻重量开始，逐步增加负荷，避免一开始就受伤。"
+                    }
+                ]
+            },
+            {
+                id: 16,
+                category: "自我保护",
+                question: "有人想打听你的私人情况（收入、家庭、感情状况），你不想透露但也不想得罪人，应该怎么说？",
+                options: [
+                    {
+                        text: "玩笑式转移：'哈哈，你这是要查户口呀？' 然后自然转移话题。",
+                        explanation: "用玩笑化解尴尬，既表达了拒绝又不会太生硬。快速转移话题避免对方追问。",
+                        firstPerson: "我会用开玩笑的语气说'查户口呀你'，然后马上问对方另一个问题。",
+                        tips: "💡 防套话技巧：用幽默包裹拒绝，让对方知趣但又不伤和气。"
+                    },
+                    {
+                        text: "模糊回答+反问：'就普通打工人呗，你呢？' 把问题抛回去。",
+                        explanation: "给出模糊答案后立即反问对方，掌握对话主动权。既回答了又没透露具体信息。",
+                        firstPerson: "我会说'和大家差不多吧'，然后马上反问对方同样的问题。",
+                        tips: "💡 反问是防套话的利器，既避免了直接回答，又把对话焦点转移到对方身上。"
+                    },
+                    {
+                        text: "故作神秘：'这个嘛...秘密！' 配合神秘微笑，既拒绝又留有余地。",
+                        explanation: "用神秘感制造趣味，让对方感觉你不是在拒绝分享，而是有特别原因。",
+                        firstPerson: "对不太熟但不想得罪的人，我会笑着说'这是秘密哦'，通常对方就不会再问。",
+                        tips: "💡 '秘密'这个词很神奇，既拒绝了对方，又激发了对方的好奇和尊重。"
+                    },
+                    {
+                        text: "直接但礼貌地设限：'这个我一般不太聊，不好意思哈。' 清晰表达边界。",
+                        explanation: "明确但礼貌地表达你的边界，成熟的人会尊重这种清晰度。",
+                        firstPerson: "对于越界的问题，我现在会直接说'这个我不太方便说'，简洁明了。",
+                        tips: "💡 设立清晰的人际边界不是不友好，而是成熟和自我保护的表现。"
+                    }
+                ]
+            },
+            {
+                id: 17,
+                category: "基础社交",
+                question: "想夸奖对方但不想显得虚假或拍马屁，如何让赞美听起来真诚？",
+                options: [
+                    {
+                        text: "夸具体细节而非整体：'你今天口红的颜色特别衬你的肤色' 而不是'你真好看'。",
+                        explanation: "具体细节让赞美显得观察细致，更有可信度。整体赞美容易显得空洞和敷衍。",
+                        firstPerson: "我会仔细观察对方的变化，然后夸一个具体的点，这样显得特别真诚。",
+                        tips: "💡 真诚赞美公式：观察细节 + 具体描述 + 表达感受"
+                    },
+                    {
+                        text: "夸后天努力而非先天条件：'你这个发型打理得真好' 而非'你头发天生就好看'。",
+                        explanation: "夸赞对方的努力和选择，比夸赞天生条件更让对方感到被看见和认可。",
+                        firstPerson: "我会夸对方花了心思的地方，比如穿搭、发型、妆容，这样对方会特别开心。",
+                        tips: "💡 人们更希望被认可的是自己的选择和努力，而不是无法改变的天赋。"
+                    },
+                    {
+                        text: "通过第三方表达：'我听小王说上次那个项目多亏了你' 增加可信度。",
+                        explanation: "借他人之口表达赞美，既避免了当面赞美的尴尬，又增加了可信度。",
+                        firstPerson: "有时候我会说'某某跟我说你特别擅长...'，这样的赞美显得更客观。",
+                        tips: "💡 借他人之口的赞美是最高级的社交技巧，既真诚又不显得刻意。"
+                    },
+                    {
+                        text: "表达赞美对你的影响：'听你讲完这个观点，我有了新的启发'。",
+                        explanation: "将赞美转化为'你对我有帮助'的表达，让对方感受到自己的价值。",
+                        firstPerson: "我会说'跟你聊天总能学到新东西'，这样对方会觉得自己的分享有意义。",
+                        tips: "💡 最打动人心的赞美是让对方感受到TA对你的积极影响。"
+                    }
+                ]
+            },
+            {
+                id: 18,
+                category: "职场沟通",
+                question: "需要向领导汇报坏消息或项目问题，如何表达既承担责任又不显得无能？",
+                options: [
+                    {
+                        text: "问题+分析+解决方案：'出现了XX问题，原因是XX，我建议采取XX措施解决。'",
+                        explanation: "系统化汇报显示你的思考深度和解决问题的能力。领导最需要的是解决方案，而不仅是问题。",
+                        firstPerson: "我会按照'问题-原因-解决方案'的结构准备汇报，这样领导会觉得我考虑周全。",
+                        tips: "💡 汇报问题的黄金结构：1.事实 2.原因 3.已采取措施 4.建议方案 5.所需支持"
+                    },
+                    {
+                        text: "提前预警而非事后汇报：'我注意到项目有XX风险，想提前跟您汇报一下可能的影响。'",
+                        explanation: "将'汇报问题'转化为'风险预警'，显示你的前瞻性和责任心。",
+                        firstPerson: "一旦发现风险苗头，我会立即汇报，这样即使真出问题领导也有心理准备。",
+                        tips: "💡 职场高手不是不出问题，而是能提前预见问题并预警。"
+                    },
+                    {
+                        text: "寻求指导而非推卸责任：'在这个问题上我需要您的指导，您看我们应该优先处理哪个方面？'",
+                        explanation: "将问题汇报转化为寻求指导，既承认了困难又显示了尊重和学习的意愿。",
+                        firstPerson: "复杂问题我会说'想听听您的建议'，领导通常愿意分享经验。",
+                        tips: "💡 聪明地示弱：承认需要帮助比硬撑到问题爆发更显职业成熟。"
+                    },
+                    {
+                        text: "数据化汇报：'问题导致进度延迟15%，预计影响成本XX元，如果采取A方案可减少70%影响。'",
+                        explanation: "用数据说话让汇报更客观专业。量化影响和解决方案效果，帮助领导快速决策。",
+                        firstPerson: "我现在汇报问题都会准备具体数据，这样沟通效率高，领导也容易做决定。",
+                        tips: "💡 数据是最好的沟通语言：具体化、量化、可视化问题与解决方案。"
+                    }
+                ]
+            },
+            {
+                id: 19,
+                category: "深度社交",
+                question: "想要和某位前辈/老师建立深度连接，而不仅仅是表面问候，应该如何开始？",
+                options: [
+                    {
+                        text: "请教具体问题：'我最近在看XX书，其中XX观点不太理解，能请教您的看法吗？'",
+                        explanation: "请教具体问题比泛泛聊天更容易建立深度连接。显示你认真思考并尊重对方的专业。",
+                        firstPerson: "我会准备一个具体、有深度的问题，这样前辈会感受到我的诚意和思考。",
+                        tips: "💡 向上社交的关键：提出好问题 > 展示好答案。好问题能激发对方的分享欲。"
+                    },
+                    {
+                        text: "表达持续关注：'我关注您的工作很久了，特别是您在XX项目中的做法让我很受启发。'",
+                        explanation: "表达长期关注和具体欣赏，让对方感受到你的真诚而非临时起意。",
+                        firstPerson: "我会提前研究对方的成就，然后提到具体细节，这样对方会觉得我是真心敬佩。",
+                        tips: "💡 深度连接的前提：做足功课。了解对方的经历、观点、成就，找到真正的共鸣点。"
+                    },
+                    {
+                        text: "寻求反馈而非仅仅夸奖：'我尝试了您上次提到的方法，遇到了XX情况，您觉得我应该怎么调整？'",
+                        explanation: "将赞美转化为学习行动，并寻求反馈。显示你不仅听进去了，还在实践中思考。",
+                        firstPerson: "我会把对方的建议付诸实践，然后带着实践结果去请教，这样对话就自然深入了。",
+                        tips: "💡 最好的赞美是：不仅听了你的话，还认真实践并回来反馈。"
+                    },
+                    {
+                        text: "提供价值交换：'我注意到您最近在研究XX，我正好有这方面的资料/资源，分享给您看看是否有用。'",
+                        explanation: "提供力所能及的帮助，建立双向关系而非单向索取。价值交换是深度关系的基石。",
+                        firstPerson: "我会观察对方可能需要什么，然后提供我能给的帮助，哪怕很小。",
+                        tips: "💡 向上社交不是索取，而是价值交换。思考'我能为对方提供什么价值'。"
+                    }
+                ]
+            },
+            {
+                id: 20,
+                category: "特殊场合",
+                question: "需要请假但担心领导不高兴或工作受影响，应该如何沟通请假事宜？",
+                options: [
+                    {
+                        text: "提前沟通+工作安排：'领导，我下周需要请假X天，已经将工作交接给小张，这是交接清单。'",
+                        explanation: "提前告知显示尊重，主动安排工作减轻领导担忧。清晰的交接计划让请假更易被批准。",
+                        firstPerson: "我会提前一周沟通，并准备好详细的工作交接计划，这样领导会很放心。",
+                        tips: "💡 请假沟通公式：提前时间 + 明确天数 + 工作安排 + 紧急联系方式"
+                    },
+                    {
+                        text: "说明必要原因+表达歉意：'因为XX原因需要请假，给工作带来不便很抱歉，我会尽量远程处理紧急事务。'",
+                        explanation: "说明必要原因获得理解，主动表达歉意显示责任心。提供远程支持选项减少影响。",
+                        firstPerson: "我会简单说明请假原因（不透露过多隐私），并承诺会关注工作消息。",
+                        tips: "💡 请假时适当透露原因能增加获批概率，但要注意保护个人隐私边界。"
+                    },
+                    {
+                        text: "给出补偿方案：'请假期间的工作我回来后会加班补上，确保不影响项目进度。'",
+                        explanation: "主动提出补偿方案显示职业态度。让领导看到你会为自己的请假负责。",
+                        firstPerson: "对于重要时期请假，我会主动说回来后加班补上，这样领导更容易同意。",
+                        tips: "💡 职场潜规则：请假是你的权利，但主动考虑工作影响是你的职业素养。"
+                    },
+                    {
+                        text: "选择合适的请假时机：在完成一个重要项目后、工作相对轻松时提出。",
+                        explanation: "时机选择影响请假成功率。在工作低峰期请假，对团队影响最小。",
+                        firstPerson: "我会观察工作节奏，选择相对不忙的时候请假，这样对大家都好。",
+                        tips: "💡 请假也要讲策略：关注团队工作节奏，选择影响最小的时间段。"
+                    }
+                ]
+            },
+            {
+                id: 21,
+                category: "心态建设",
+                question: "在社交中总是忍不住和他人比较，觉得自己不如别人，应该如何调整心态？",
+                options: [
+                    {
+                        text: "转换比较维度：不比结果比过程，不比天赋比努力，不比起点比进步。",
+                        explanation: "选择对自己有利的比较维度。关注成长而非成就，关注进步而非完美。",
+                        firstPerson: "我会跟自己比：'比起三个月前，我现在已经能主动打招呼了，这就是进步。'",
+                        tips: "💡 健康比较法：纵向比较（和自己比）而非横向比较（和他人比）。"
+                    },
+                    {
+                        text: "认知重构：'社交不是比赛，没有输赢。每个人的社交风格不同，找到适合自己的就好。'",
+                        explanation: "改变对社交的认知框架。从'竞争模式'切换到'自我表达模式'。",
+                        firstPerson: "我告诉自己：'我不是来比赛的，我是来连接和表达的。' 这样压力就小了。",
+                        tips: "💡 社交的核心目标是连接与表达，不是表演与竞争。"
+                    },
+                    {
+                        text: "寻找自己的独特价值：'我虽然话不多，但观察力强/共情力好/思考深入。'",
+                        explanation: "识别并肯定自己的独特优势。内向者往往有外向者不具备的深度优势。",
+                        firstPerson: "我列出自己的社交优势：善于倾听、观察细致、思考深入，这些都很宝贵。",
+                        tips: "💡 i人的天赋：深度思考、敏锐观察、强大共情、持久专注、真诚可靠。"
+                    },
+                    {
+                        text: "设定个人化社交目标：'今天的目标是和一个人深入聊10分钟' 而非'要和所有人打成一片'。",
+                        explanation: "设定符合自己特点的、可实现的社交目标。小步前进，积累信心。",
+                        firstPerson: "我每次社交只设定一个小目标，比如'主动发起一个话题'，完成了就很满足。",
+                        tips: "💡 个性化目标比通用目标更有效：根据你的能量水平和社交风格定制目标。"
+                    }
+                ]
+            },
+            {
+                id: 22,
+                category: "基础社交",
+                question: "朋友总是迟到，让你等了很久，应该如何表达不满又不伤害友谊？",
+                options: [
+                    {
+                        text: "用'I语言'表达感受：'我等了半小时有点担心，下次如果晚到可以提前告诉我吗？'",
+                        explanation: "用'I语言'（表达自己的感受）而非'You语言'（指责对方），减少防御反应。",
+                        firstPerson: "我会说'我有点着急'而不是'你又迟到'，这样对方更容易接受。",
+                        tips: "💡 非暴力沟通公式：观察事实 + 表达感受 + 说明需求 + 提出请求"
+                    },
+                    {
+                        text: "半开玩笑式提醒：'你再不来我都要变成望友石了！' 用幽默化解尴尬。",
+                        explanation: "幽默能缓和严肃气氛，表达不满的同时保持关系的轻松。",
+                        firstPerson: "对于经常迟到但关系好的朋友，我会用开玩笑的方式提醒，效果不错。",
+                        tips: "💡 对亲密朋友，幽默比严肃更有效。用玩笑包裹批评，对方更易接受。"
+                    },
+                    {
+                        text: "提前约定迟到规则：'咱们以后谁迟到超过15分钟就请喝奶茶怎么样？'",
+                        explanation: "将问题转化为游戏规则。用轻松的方式建立行为规范。",
+                        firstPerson: "我和朋友约定了'迟到请客'规则，大家反而都更守时了。",
+                        tips: "💡 将行为约束转化为有趣约定，比直接要求更易被接受。"
+                    },
+                    {
+                        text: "调整自己的安排：'如果你经常晚到，那我们约的时间我晚15分钟到，这样刚好。'",
+                        explanation: "改变自己能控制的，而非试图改变他人。调整策略适应现实。",
+                        firstPerson: "对于改不了的朋友，我会带本书或处理工作，把等待时间利用起来。",
+                        tips: "💡 成熟的人际关系智慧：改变能改变的，接受不能改变的，并聪明地适应。"
+                    }
+                ]
+            },
+            {
+                id: 23,
+                category: "职场沟通",
+                question: "同事在公开场合批评你的工作，让你很没面子，应该如何回应？",
+                options: [
+                    {
+                        text: "冷静接受合理部分：'谢谢你的反馈，XX部分确实可以改进，我会调整。'",
+                        explanation: "区分批评中的合理部分与攻击部分。接受合理批评显示专业，忽略攻击部分显示大度。",
+                        firstPerson: "我会先冷静判断批评是否合理，合理的部分我会承认并感谢。",
+                        tips: "💡 职场批评应对法：提取有价值信息，过滤情绪化表达，将批评转化为改进机会。"
+                    },
+                    {
+                        text: "提议私下讨论：'这个问题比较复杂，我们稍后单独详细讨论可以吗？'",
+                        explanation: "将公开冲突转化为私下沟通。避免在公开场合陷入争论，保护双方面子。",
+                        firstPerson: "如果批评涉及复杂问题，我会提议私下聊，这样能更深入讨论。",
+                        tips: "💡 公开场合处理冲突的原则：降温、转移、私下解决。"
+                    },
+                    {
+                        text: "用事实回应情绪：'关于你说的XX问题，我这里有数据和记录，我们可以一起核对一下。'",
+                        explanation: "用客观事实回应主观批评。数据比情绪更有说服力，也更能保护自己。",
+                        firstPerson: "如果批评不准确，我会拿出工作记录和邮件，用事实说话。",
+                        tips: "💡 职场自我保护：重要工作留痕，关键决策有据，面对质疑时事实是最好的武器。"
+                    },
+                    {
+                        text: "寻求第三方意见：'领导/XX同事也参与了这个项目，想听听你们的看法？'",
+                        explanation: "引入中立第三方，避免一对一对抗。集体讨论往往比个人争论更客观。",
+                        firstPerson: "如果争议较大，我会邀请相关同事一起讨论，避免变成个人恩怨。",
+                        tips: "💡 当争议升级时，及时引入调解者（领导或资深同事）是明智选择。"
+                    }
+                ]
+            },
+            {
+                id: 24,
+                category: "自我保护",
+                question: "感觉自己在某段关系中总是在付出，对方却很少回应，应该如何调整这种不平衡？",
+                options: [
+                    {
+                        text: "逐步减少付出，观察对方反应：暂时停止主动联系，看对方是否会主动。",
+                        explanation: "通过行为测试关系的平衡度。真正的朋友会在你后退时前进一步。",
+                        firstPerson: "我会故意减少联系频率，如果对方从不主动，我就知道这段关系需要重新评估。",
+                        tips: "💡 关系平衡测试：后退一步，给对方前进的空间。如果对方不动，你就知道答案了。"
+                    },
+                    {
+                        text: "直接表达需求：'我最近感觉我们的交流有点单向，你最近是不是特别忙？'",
+                        explanation: "温和表达观察和感受，给予对方解释机会。有时对方只是没意识到问题。",
+                        firstPerson: "我会用关心的语气询问，而不是指责，这样对方更容易接受。",
+                        tips: "💡 表达不平衡的公式：描述事实 + 表达感受 + 询问原因 + 提出希望"
+                    },
+                    {
+                        text: "调整期望值：接受这段关系就是不对等的，降低期待，减少投入。",
+                        explanation: "不是所有关系都能达到完美平衡。接受现实，调整自己的投入和期待。",
+                        firstPerson: "对于某些关系，我接受它就是不完美的，相应调整我的付出和期待。",
+                        tips: "💡 人际关系智慧：区分哪些关系值得投资，哪些只需维持表面友好。"
+                    },
+                    {
+                        text: "扩大社交圈，分散情感需求：不把情感需求寄托在一个人身上。",
+                        explanation: "情感需求分散化能减少对单段关系的过度依赖和失望。",
+                        firstPerson: "我现在有不同的朋友满足不同需求：聊工作的、聊生活的、分享爱好的。",
+                        tips: "💡 健康的情感生态：多段中等深度关系 > 一段过度投入关系 > 多段浅层关系"
+                    }
+                ]
+            },
+            {
+                id: 25,
+                category: "深度社交",
+                question: "想要约心仪的人出去，但又怕被拒绝尴尬，应该如何邀约？",
+                options: [
+                    {
+                        text: "用轻松活动测试：'最近有部电影好像不错，有兴趣一起看吗？' 而非正式约会。",
+                        explanation: "用轻松、低压力的活动作为邀约，减少对方的心理负担和拒绝概率。",
+                        firstPerson: "我会提议看电影、看展览等有具体内容的活动，这样比吃饭更轻松。",
+                        tips: "💡 初次邀约技巧：选择有时限的活动（电影2小时），而非开放式活动（吃饭可长可短）。"
+                    },
+                    {
+                        text: "给出选择而非提问：'周末有空吗？我想约你看电影或者喝咖啡。' 给予选择权。",
+                        explanation: "给出选项让对方选择，比单纯问'有没有空'更容易获得肯定答复。",
+                        firstPerson: "我会提供2-3个选项，让对方选，这样成功率更高。",
+                        tips: "💡 邀约心理学：人类更喜欢做选择题，而不是是非题。"
+                    },
+                    {
+                        text: "用群体活动过渡：'我们几个朋友周末去爬山，你要不要一起来？'",
+                        explanation: "用群体活动作为邀约借口，减少单独约会的压力和被拒绝的尴尬。",
+                        firstPerson: "如果不确定对方是否愿意单独见面，我会先邀请参加群体活动。",
+                        tips: "💡 关系升级路径：群体活动 → 小团体活动 → 一对一活动，逐步推进。"
+                    },
+                    {
+                        text: "直接但留有余地：'很想约你吃饭，如果你最近有空的话。没空也没关系，下次再约。'",
+                        explanation: "直接表达意愿，同时给对方拒绝的空间。真诚而不过度施压。",
+                        firstPerson: "我现在会直接说'想约你'，但加上'不方便也没关系'，这样双方都轻松。",
+                        tips: "💡 成熟的邀约态度：勇敢表达意愿，坦然接受任何结果。"
+                    }
+                ]
+            },
+            {
+                id: 26,
+                category: "特殊场合",
+                question: "参加婚礼/生日宴等场合，不知道送什么礼物，应该如何选择？",
+                options: [
+                    {
+                        text: "直接询问需求：'你最近有什么想要的东西吗？或者有没有不喜欢的礼物类型？'",
+                        explanation: "直接询问是最稳妥的方式。避免猜测错误，确保礼物符合对方心意。",
+                        firstPerson: "对于亲密朋友，我会直接问，这样送的礼物对方一定喜欢。",
+                        tips: "💡 送礼原则：实用性 > 美观性，对方需要的 > 你认为好的。"
+                    },
+                    {
+                        text: "选择可退换的礼物：礼品卡、品牌购物卡等，让对方自己选择。",
+                        explanation: "给予选择权的礼物最安全。避免送出不合适或重复的礼物。",
+                        firstPerson: "如果不确定对方喜好，我会送购物卡，虽然不够个性化但很实用。",
+                        tips: "💡 万能礼物选择：品牌礼品卡、鲜花+贺卡、高品质食品礼盒。"
+                    },
+                    {
+                        text: "送体验而非物品：按摩券、烹饪课、展览门票等，创造共同回忆。",
+                        explanation: "体验式礼物更有记忆点，且不会占用空间。还能为关系创造新话题。",
+                        firstPerson: "我现在喜欢送体验类礼物，比如双人下午茶券，可以一起享用。",
+                        tips: "💡 体验式礼物的优势：创造回忆、无收纳压力、可共享、话题性强。"
+                    },
+                    {
+                        text: "观察对方生活需求：注意对方最近提到需要什么，或生活中缺什么。",
+                        explanation: "细心观察比盲目选择更有意义。对方无意中提到的需求是最好的礼物灵感。",
+                        firstPerson: "我会留意朋友平时的抱怨或向往，比如'好想买个XX'，然后记下来。",
+                        tips: "💡 最好的礼物是：对方需要但自己还没买，或舍不得买的东西。"
+                    }
+                ]
+            },
+            {
+                id: 27,
+                category: "心态建设",
+                question: "害怕在微信上主动联系别人，担心打扰对方或不知说什么，应该如何克服？",
+                options: [
+                    {
+                        text: "设定联系模板：准备几个开场白模板，根据不同关系选择使用。",
+                        explanation: "提前准备能降低即时反应压力。建立'联系语料库'，需要时直接调用。",
+                        firstPerson: "我有几个固定开场白：分享有趣内容、询问近况、回忆共同经历，很好用。",
+                        tips: "💡 微信联系模板：1.分享式 2.询问式 3.回忆式 4.求助式（轻度）"
+                    },
+                    {
+                        text: "从点赞评论开始：先点赞对方朋友圈，如果对方回应再私聊，自然过渡。",
+                        explanation: "从低强度互动开始，逐步升级。点赞评论是微信社交的'敲门砖'。",
+                        firstPerson: "我会先点赞评论，如果对方回复积极，再考虑私聊，这样不突兀。",
+                        tips: "💡 微信关系升级路径：点赞 → 评论 → 简单私聊 → 深度聊天 → 线下见面"
+                    },
+                    {
+                        text: "明确联系目的：'我联系TA是为了XX目的'，准备好相关内容，避免漫无目的尬聊。",
+                        explanation: "目的明确能减少焦虑。知道自己要说什么，就不怕没话说。",
+                        firstPerson: "每次联系前我会想清楚：1.为什么联系 2.要说什么 3.期待什么回应。",
+                        tips: "💡 有效沟通的前提：清晰的目的 + 简洁的内容 + 尊重的态度。"
+                    },
+                    {
+                        text: "接受可能的不回复：'对方可能没看到/在忙/不想回'，不把不回复等同于拒绝或讨厌。",
+                        explanation: "调整对回复的期待。现代人信息过载，不回复有很多可能，不一定是针对你。",
+                        firstPerson: "我告诉自己：'不回复很正常，不代表什么。' 这样就不会内耗了。",
+                        tips: "💡 微信社交心态：主动是你的权利，回复是对方的自由。"
+                    }
+                ]
+            },
+            {
+                id: 28,
+                category: "基础社交",
+                question: "聊天时对方一直在说自己，很少问你问题，你感到被忽视，应该如何应对？",
+                options: [
+                    {
+                        text: "主动插入自己的经历：'你提到XX让我想起我上次...' 自然引入自己。",
+                        explanation: "用连接词自然过渡到自己的分享。既不打断对方，又给自己表达空间。",
+                        firstPerson: "我会用'这让我想到...'来分享自己的相关经历，这样对话就平衡了。",
+                        tips: "💡 对话平衡技巧：倾听时找连接点，分享时回到共同话题。"
+                    },
+                    {
+                        text: "直接但温和地表达：'听你说了这么多，我也想分享一下我的想法...'",
+                        explanation: "温和地表达参与意愿。直接但友好的表达通常会被接受。",
+                        firstPerson: "如果对方一直说不停，我会笑着说'我也想说两句'，然后自然接话。",
+                        tips: "💡 健康对话需要双向流动，偶尔主动争取发言权是必要的。"
+                    },
+                    {
+                        text: "用提问引导对方关注你：'你觉得我这种情况应该怎么办？' 把话题引向自己。",
+                        explanation: "通过提问邀请对方参与你的话题。将'倾诉者'转化为'建议者'角色。",
+                        firstPerson: "我会问'如果是你，你会怎么处理？' 这样对方就会开始关注我的情况。",
+                        tips: "💡 对话引导技巧：用提问将焦点转移到自己，同时保持对方的参与感。"
+                    },
+                    {
+                        text: "评估关系价值：如果对方总是这样，减少深入交流，保持表面友好即可。",
+                        explanation: "不是所有人都值得深度交流。识别单向关系，调整投入程度。",
+                        firstPerson: "对于只说不听的人，我会保持礼貌但减少分享，保护自己的能量。",
+                        tips: "💡 人际筛选标准：能双向交流 > 能单向倾听 > 只说不听 > 不听不说"
+                    }
+                ]
+            },
+            {
+                id: 29,
+                category: "职场沟通",
+                question: "需要跨部门合作，但对方部门不配合、拖延，应该如何推动？",
+                options: [
+                    {
+                        text: "明确共同利益：'这个项目做好了，我们两个部门都能得到领导认可。'",
+                        explanation: "找到利益共同点，建立合作基础。让对方看到配合的价值和好处。",
+                        firstPerson: "我会强调项目对对方部门的好处，而不仅仅是对我们部门的好处。",
+                        tips: "💡 跨部门合作核心：找到共同目标，建立利益共同体，而非单方面要求。"
+                    },
+                    {
+                        text: "升级但谨慎：先尝试直接沟通，无效时再请双方领导协调。",
+                        explanation: "逐级升级问题，给直接沟通机会。避免一开始就找领导，破坏关系。",
+                        firstPerson: "我会先和对方同事沟通3次，如果还是拖延，再请领导协调。",
+                        tips: "💡 问题升级路径：直接沟通 → 书面提醒 → 对方领导 → 双方领导会议"
+                    },
+                    {
+                        text: "提供便利而非增加负担：'你只需要提供XX数据，剩下的我来处理。'",
+                        explanation: "降低对方的配合成本。将复杂任务简化为简单动作，提高配合意愿。",
+                        firstPerson: "我会尽量简化对方需要做的事，把困难的部分留给自己。",
+                        tips: "💡 推动合作的秘诀：让对方'举手之劳'就能帮你，而不是'大动干戈'。"
+                    },
+                    {
+                        text: "建立个人关系：先建立私下友好关系，再谈工作配合。",
+                        explanation: "关系先行，工作后至。有个人关系基础，工作配合会更顺畅。",
+                        firstPerson: "我会先和对方部门的同事聊聊工作外的话题，建立一些私人连接。",
+                        tips: "💡 职场潜规则：有关系好办事。个人关系能润滑正式的职场合作。"
+                    }
+                ]
+            },
+            {
+                id: 30,
+                category: "自我保护",
+                question: "被朋友/同事借钱，你不想借但不想伤感情，应该如何拒绝？",
+                options: [
+                    {
+                        text: "统一拒绝话术：'不好意思，我的钱都在理财/还贷，拿不出来。'",
+                        explanation: "准备一个无法反驳的通用理由。理财、房贷等理由既真实又难以验证。",
+                        firstPerson: "我统一用'钱在理财'这个理由，简洁有效，对方也不会再追问。",
+                        tips: "💡 借钱拒绝黄金理由：钱在理财/定期存款/还房贷/父母保管。"
+                    },
+                    {
+                        text: "提供其他帮助：'我虽然没法借钱，但可以帮你想想其他筹钱的方法。'",
+                        explanation: "拒绝借钱但提供其他形式帮助。显示关心和支持，缓解拒绝的尴尬。",
+                        firstPerson: "我会说'我可以帮你问问有没有兼职机会'，这样既拒绝了又显得愿意帮忙。",
+                        tips: "💡 拒绝的艺术：说不+但是（提供替代方案）= 既保护自己又不伤关系"
+                    },
+                    {
+                        text: "设定小额借款原则：'我最多只能借XX元（你能接受的金额），再多真的没办法。'",
+                        explanation: "设定你能接受的借款上限。既表达了帮助意愿，又控制了风险。",
+                        firstPerson: "如果关系好且金额小，我会借一个我能承受损失的数额。",
+                        tips: "💡 借款原则：只借你能承受损失的金额，做好对方不还的心理准备。"
+                    },
+                    {
+                        text: "直接但温柔地拒绝：'亲爱的，我真的不想因为钱影响我们的感情，所以从不借钱给朋友。'",
+                        explanation: "用'为关系好'作为拒绝理由。将拒绝包装为对关系的保护。",
+                        firstPerson: "对好朋友我会真诚说'我怕钱伤感情'，真正的好朋友会理解。",
+                        tips: "💡 高级拒绝技巧：将'不借给你'转化为'保护我们的关系'。"
+                    }
+                ]
+            },
+            {
+                id: 31,
+                category: "深度社交",
+                question: "想要建立自己的社交圈，但不知道从何开始，应该如何迈出第一步？",
+                options: [
+                    {
+                        text: "从兴趣社群入手：参加读书会、运动小组、技能学习班等有共同兴趣的群体。",
+                        explanation: "共同兴趣是建立连接的最佳催化剂。结构化活动减少了社交压力。",
+                        firstPerson: "我加入了本地的读书会和徒步群，因为有共同话题，交朋友容易多了。",
+                        tips: "💡 i人交友最佳场所：有明确主题和结构的兴趣小组，而非开放式社交场合。"
+                    },
+                    {
+                        text: "主动组织小型活动：邀请2-3个相对熟悉的人一起吃饭、看展、运动。",
+                        explanation: "从小范围、低压力活动开始。作为组织者能自然掌握社交节奏。",
+                        firstPerson: "我会组织3-4人的小聚会，人数少压力小，容易深入交流。",
+                        tips: "💡 社交活动规模与深度成反比：人数越少，交流越深；人数越多，交流越浅。"
+                    },
+                    {
+                        text: "利用现有关系延伸：通过现有朋友认识TA的朋友，逐步扩大圈子。",
+                        explanation: "信任传递原理。通过中间人介绍，能快速建立初步信任。",
+                        firstPerson: "我会请朋友介绍TA觉得和我合得来的朋友，这样匹配度高。",
+                        tips: "💡 社交圈扩展公式：现有好友 → 好友的好友 → 好友的好友的好友..."
+                    },
+                    {
+                        text: "专注个人成长：先投资自己，吸引同频的人自然靠近。",
+                        explanation: "让自己成为有价值、有趣的人，高质量的人际关系会自然发生。",
+                        firstPerson: "我专注于发展自己的兴趣爱好和专业技能，发现志同道合的人自然会出现。",
+                        tips: "💡 社交的最高境界：不是寻找朋友，而是成为别人想交的朋友。"
+                    }
+                ]
+            },
+            {
+                id: 32,
+                category: "特殊场合",
+                question: "需要道歉但觉得直接说'对不起'太生硬，如何让道歉更真诚有效？",
+                options: [
+                    {
+                        text: "具体描述错误+表达理解：'我为XX事道歉，我知道这让你感到XX，我完全理解你的感受。'",
+                        explanation: "具体化错误显示反思深度，表达共情显示理解对方的感受。",
+                        firstPerson: "我会具体说出我错在哪里，以及我知道这给对方带来了什么影响。",
+                        tips: "💡 有效道歉公式：承认具体错误 + 表达共情理解 + 说明改正措施 + 请求原谅"
+                    },
+                    {
+                        text: "专注对方感受而非辩解：'我的行为让你不舒服了，我很抱歉。' 不添加'但是...'。",
+                        explanation: "道歉时辩解会抵消诚意。专注于对方的感受，而非解释自己的动机。",
+                        firstPerson: "我现在道歉时绝不说'但是'，只关注对方的感受，这样对方更容易接受。",
+                        tips: "💡 道歉的大忌：'对不起，但是...'。辩解会让道歉前功尽弃。"
+                    },
+                    {
+                        text: "提出补救措施：'为了弥补，我愿意做XX来改正我的错误。'",
+                        explanation: "行动比语言更有力。提出具体改正措施，显示道歉的诚意和决心。",
+                        firstPerson: "道歉时我会同时提出我能做什么来弥补，这样对方能看到我的诚意。",
+                        tips: "💡 道歉的升级：语言道歉 → 行动弥补 → 行为改变 → 关系修复"
+                    },
+                    {
+                        text: "给予对方反应时间：道歉后不要求立即原谅，尊重对方需要时间消化情绪。",
+                        explanation: "真正的道歉尊重对方的情绪过程。不施加压力要求立即和解。",
+                        firstPerson: "我说完道歉后会补充'你不用现在就原谅我，我理解你需要时间'。",
+                        tips: "💡 成熟的关系修复：给予对方情绪空间，不期待立即回到从前。"
+                    }
+                ]
+            },
+            {
+                id: 33,
+                category: "心态建设",
+                question: "总是过度分析别人的话，担心话里有话、弦外之音，应该如何停止这种过度思考？",
+                options: [
+                    {
+                        text: "采用字面解读原则：除非有明确证据，否则按字面意思理解别人的话。",
+                        explanation: "简化解读规则，减少猜测负担。大多数时候，人们说的话就是字面意思。",
+                        firstPerson: "我现在告诉自己：'除非对方明确暗示，否则按字面意思理解。'",
+                        tips: "💡 沟通的基本原则：相信对方说的就是TA想表达的，除非有明确矛盾证据。"
+                    },
+                    {
+                        text: "设定'分析时限'：允许自己思考5分钟，然后强制停止，转移注意力。",
+                        explanation: "限制过度思考的时间。给思维设定边界，防止陷入无限循环。",
+                        firstPerson: "我会设置5分钟倒计时，时间一到就去做其他事，不让思维失控。",
+                        tips: "💡 思维管理技巧：给负面思维设定时间限制，时间一到就'换台'。"
+                    },
+                    {
+                        text: "直接确认而非猜测：'你刚才说的XX，是指...的意思吗？' 直接询问澄清。",
+                        explanation: "用直接沟通代替内心猜测。大多数误解都源于猜测而非确认。",
+                        firstPerson: "如果不确定对方的意思，我会直接问，这比自己瞎猜高效多了。",
+                        tips: "💡 沟通的黄金法则：猜测产生误解，确认带来理解。"
+                    },
+                    {
+                        text: "接受不确定性：'我无法100%知道别人的想法，这很正常。'",
+                        explanation: "接受人际沟通中的模糊性和不确定性。完美理解是不可能的。",
+                        firstPerson: "我接受了一个事实：'我永远无法完全知道别人在想什么，这没关系。'",
+                        tips: "💡 人际成熟度标志：能够容忍一定程度的不确定性和模糊性。"
+                    }
+                ]
+            },
+            {
+                id: 34,
+                category: "基础社交",
+                question: "想给不太熟的人送礼物（如老师、领导、客户），不知道送什么合适，应该注意什么？",
+                options: [
+                    {
+                        text: "选择安全通用的礼物：高品质食品礼盒、品牌办公用品、有品味的书籍。",
+                        explanation: "避免个性化、私密化礼物。选择通用、实用、不易出错的礼物。",
+                        firstPerson: "我会送茶叶、咖啡、巧克力等食品礼盒，几乎人人都适用。",
+                        tips: "💡 给不熟的人送礼原则：实用 > 贵重，通用 > 个性，体面 > 惊喜。"
+                    },
+                    {
+                        text: "注意价格适中：礼物太便宜显得不重视，太贵重让对方有压力。",
+                        explanation: "价格要符合关系程度和场合。中等偏上的品质，不过分奢华。",
+                        firstPerson: "我会选择300-500元左右的礼物，既有品质又不会让对方有压力。",
+                        tips: "💡 礼物价格参考：普通关系200-500元，较好关系500-1000元，亲密关系无上限。"
+                    },
+                    {
+                        text: "附上手写卡片：简单表达感谢或祝福，让礼物更有温度。",
+                        explanation: "卡片能传递真诚，弥补礼物本身的非个性化。手写比打印更有诚意。",
+                        firstPerson: "即使礼物普通，一张真诚的手写卡片也能大大提升礼物的分量。",
+                        tips: "💡 礼物的灵魂在心意，卡片是传递心意的最佳载体。"
+                    },
+                    {
+                        text: "考虑对方文化禁忌：了解对方的宗教、文化背景，避免触犯禁忌。",
+                        explanation: "送礼前做基本背景调查。避免送钟（送终）、伞（散）、鞋（邪）等禁忌物品。",
+                        firstPerson: "如果对方有特殊文化背景，我会提前查一下有什么送礼禁忌。",
+                        tips: "💡 送礼前必查：对方文化禁忌、宗教信仰、个人偏好、过敏史（食品）。"
+                    }
+                ]
+            },
+            {
+                id: 35,
+                category: "职场沟通",
+                question: "领导给你安排了一个明显超出你能力范围的任务，你应该如何应对？",
+                options: [
+                    {
+                        text: "坦诚能力边界+寻求支持：'这个任务对我来说有挑战，我需要XX方面的指导/培训。'",
+                        explanation: "诚实评估能力，主动提出学习需求。显示你的自知之明和成长意愿。",
+                        firstPerson: "我会直接说'这部分我需要学习'，然后请领导安排培训或指导。",
+                        tips: "💡 职场成长心态：承认不懂不是弱点，拒绝学习才是。"
+                    },
+                    {
+                        text: "分解任务+分阶段完成：'我可以先完成A部分，B部分我需要更多时间学习。'",
+                        explanation: "将大任务分解为可管理的小步骤。设定合理的阶段性目标。",
+                        firstPerson: "我会把任务拆解，先做会的部分，不会的部分制定学习计划。",
+                        tips: "💡 应对挑战性任务：分解 → 排序 → 学习 → 执行 → 反馈 → 调整"
+                    },
+                    {
+                        text: "提议合作而非独自承担：'这个任务涉及XX领域，我建议和小张合作，他在这方面有经验。'",
+                        explanation: "建议团队合作而非个人硬扛。显示你的团队意识和资源整合能力。",
+                        firstPerson: "如果任务确实超出我个人能力，我会主动提议团队合作。",
+                        tips: "💡 职场成功要素：个人能力重要，但整合资源的能力更重要。"
+                    },
+                    {
+                        text: "询问任务优先级：'领导，这个任务和手头的XX项目哪个优先级更高？我需要合理安排时间。'",
+                        explanation: "通过确认优先级争取调整时间或资源。让领导帮你做资源分配决策。",
+                        firstPerson: "我会请领导明确优先级，这样我就知道该投入多少精力。",
+                        tips: "💡 管理领导期望：通过提问让领导参与你的工作计划，避免单方面承诺。"
+                    }
+                ]
+            },
+            {
+                id: 36,
+                category: "自我保护",
+                question: "被人当众开过分的玩笑，让你感到尴尬或羞辱，应该如何回应？",
+                options: [
+                    {
+                        text: "平静但坚定地表达：'这个玩笑我不觉得好笑，请不要再开这样的玩笑了。'",
+                        explanation: "清晰表达你的边界。平静但坚定的态度最有力量，既不激化矛盾又明确立场。",
+                        firstPerson: "我会看着对方的眼睛，平静地说'我不喜欢这个玩笑'，通常对方就会收敛。",
+                        tips: "💡 边界设定技巧：语气平静，眼神坚定，表述清晰，不解释不辩解。"
+                    },
+                    {
+                        text: "用沉默回应：不笑、不回应、转移视线，用非语言信号表达不认可。",
+                        explanation: "有时沉默比语言更有力量。拒绝配合对方的'笑点'，让玩笑自然冷却。",
+                        firstPerson: "对于低级的玩笑，我就面无表情地看着对方，对方通常就会尴尬。",
+                        tips: "💡 非语言拒绝：不笑、不接话、不看对方，是表达不满的无声方式。"
+                    },
+                    {
+                        text: "反问让对方解释：'你觉得这个玩笑好笑在哪里？能解释一下吗？'",
+                        explanation: "要求对方解释玩笑的'笑点'，往往会让对方意识到玩笑的不当之处。",
+                        firstPerson: "我会问'我不太懂，这个哪里好笑？' 对方通常解释不下去。",
+                        tips: "💡 应对不当玩笑：不生气，只困惑。用提问让对方自我反思。"
+                    },
+                    {
+                        text: "事后私下沟通：'你刚才的玩笑让我不太舒服，希望以后注意。'",
+                        explanation: "避免当众冲突，私下解决问题。给予对方改正机会，同时保护关系。",
+                        firstPerson: "如果不想当众冲突，我会事后私下和对方说，这样对方更容易接受。",
+                        tips: "💡 冲突处理策略：能私下解决的不公开，能温和解决的不激烈。"
+                    }
+                ]
+            },
+            {
+                id: 37,
+                category: "深度社交",
+                question: "想要结束一段消耗性的友谊/关系，但不想做得太绝，应该如何体面地疏远？",
+                options: [
+                    {
+                        text: "逐步减少联系频率：从每天联系变为每周，再变为每月，自然淡化。",
+                        explanation: "用渐行渐远代替突然断联。减少联系频率，让关系自然冷却。",
+                        firstPerson: "我会慢慢拉长回复时间和见面间隔，让疏远显得自然而非刻意。",
+                        tips: "💡 关系淡出技巧：延长回应时间 + 减少主动联系 + 简化交流内容"
+                    },
+                    {
+                        text: "用'忙'作为合理理由：'最近工作/学习特别忙，可能没太多时间联系。'",
+                        explanation: "用客观原因解释疏远。工作忙碌是现代社会最容易被接受的关系疏远理由。",
+                        firstPerson: "我会说'最近项目特别忙'，这是最不会伤害对方的疏远理由。",
+                        tips: "💡 体面疏远的通用理由：工作变动、家庭责任、健康问题、地理位置变化。"
+                    },
+                    {
+                        text: "保持表面友好但减少深度交流：见面依然打招呼，但不再分享内心感受。",
+                        explanation: "关系降级而非断绝。从深度朋友变为普通熟人，保持基本礼貌。",
+                        firstPerson: "我会把对方从'亲密朋友'名单移到'普通朋友'名单，调整相处模式。",
+                        tips: "💡 关系分层管理：挚友 → 好友 → 普通朋友 → 熟人 → 点头之交"
+                    },
+                    {
+                        text: "直接但温和地沟通：'我感觉我们的关系让我有些疲惫，可能需要一些空间。'",
+                        explanation: "对于特别消耗的关系，直接沟通可能是最人道的选择。",
+                        firstPerson: "如果是特别消耗的关系，我会直接但温和地表达我需要空间。",
+                        tips: "💡 直接沟通的原则：对事不对人，表达感受而非指责，给予对方尊严。"
+                    }
+                ]
+            },
+            {
+                id: 38,
+                category: "特殊场合",
+                question: "在电梯里遇到领导/高层，只有你们两个人，应该如何应对避免尴尬？",
+                options: [
+                    {
+                        text: "简单问候+适度寒暄：'X总早，今天天气真不错/会议在X楼对吧？'",
+                        explanation: "保持基本礼貌，选择安全话题。天气、工作相关话题最安全。",
+                        firstPerson: "我会微笑说'X总早'，然后问一个工作相关的小问题。",
+                        tips: "💡 电梯社交公式：微笑问候 + 安全话题 + 适度沉默（如果对方不想聊）"
+                    },
+                    {
+                        text: "观察对方意愿：如果对方看手机或不想聊天，简单问候后保持安静即可。",
+                        explanation: "尊重对方的社交意愿。不是每次电梯相遇都必须聊天，安静也是礼貌。",
+                        firstPerson: "我会观察对方是否想聊天，如果对方明显不想，我就保持安静。",
+                        tips: "💡 电梯社交礼仪：给对方选择聊或不聊的权利，不强行尬聊。"
+                    },
+                    {
+                        text: "准备1-2个话题备用：最近的公司新闻、行业动态、天气等。",
+                        explanation: "提前准备话题避免临场慌张。有准备就能从容应对各种情况。",
+                        firstPerson: "我手机备忘录里有'电梯话题库'，需要时随时可以看一眼。",
+                        tips: "💡 电梯话题安全清单：天气、最近的公司活动、行业新闻、节假日安排。"
+                    },
+                    {
+                        text: "将尴尬转化为机会：'正好遇到您，想简单汇报一下XX工作的进展...'",
+                        explanation: "将随机相遇转化为工作机会。简洁汇报工作，显示你的主动性和敬业。",
+                        firstPerson: "如果有重要工作进展，我会利用电梯时间做30秒简短汇报。",
+                        tips: "💡 职场机会思维：将每个偶遇都视为展示自己的机会，但注意时间把控。"
+                    }
+                ]
+            },
+            {
+                id: 39,
+                category: "心态建设",
+                question: "在社交中总是担心自己说错话、做错事，这种完美主义心态应该如何调整？",
+                options: [
+                    {
+                        text: "设定'足够好'标准：'社交的目标是连接，不是完美表演。'",
+                        explanation: "用'足够好'替代'完美'。降低标准，减少自我压力。",
+                        firstPerson: "我告诉自己：'完成比完美重要，参与比表现重要。'",
+                        tips: "💡 社交的80分原则：做到80分就够了，追求100分只会让自己痛苦。"
+                    },
+                    {
+                        text: "接受'每个人都会犯错'：观察他人也会说错话，但大家很快都忘记了。",
+                        explanation: "通过观察获得客观认知。你会发现别人也常犯错，但世界照样运转。",
+                        firstPerson: "我开始注意别人也会说错话，但没人记得，这样我就不怕自己犯错了。",
+                        tips: "💡 客观化练习：记录他人社交中的小失误，你会发现这多么普遍和正常。"
+                    },
+                    {
+                        text: "练习'故意不完美'：在低风险场合故意说些不完美的话，适应不完美的感觉。",
+                        explanation: "暴露疗法：主动体验恐惧，降低敏感度。从低风险开始练习。",
+                        firstPerson: "我会在便利店、咖啡店等低风险场合，故意说些不够完美的话。",
+                        tips: "💡 恐惧消除法：主动接触让你恐惧的事物（在安全范围内），恐惧会自然减少。"
+                    },
+                    {
+                        text: "关注过程而非结果：'我今天主动发起了一次对话，无论结果如何都是进步。'",
+                        explanation: "将评价标准从'结果好坏'转为'是否尝试'。尝试本身就是成功。",
+                        firstPerson: "我现在更关注'我尝试了什么'而不是'我表现如何'。",
+                        tips: "💡 成长型思维：关注进步而非完美，关注尝试而非结果，关注学习而非表现。"
+                    }
+                ]
+            },
+            {
+                id: 40,
+                category: "基础社交",
+                question: "想要安慰心情低落的朋友，但怕说错话让TA更难过，应该注意什么？",
+                options: [
+                    {
+                        text: "避免说'你应该...'：提供倾听而非指导，除非对方明确寻求建议。",
+                        explanation: "人在情绪中时更需要被理解而非被指导。未经请求的建议往往适得其反。",
+                        firstPerson: "我现在会先问'你需要我倾听还是给建议？' 这样最安全。",
+                        tips: "💡 安慰的首要原则：先情绪，后问题；先共情，后解决。"
+                    },
+                    {
+                        text: "不说'我理解你的感受'：除非你有完全相同经历，否则这种理解是虚假的。",
+                        explanation: "每个人的感受都是独特的。说'我无法完全理解，但我愿意听你说'更真诚。",
+                        firstPerson: "我会说'我可能无法完全体会，但我会尽力理解'，这样更真实。",
+                        tips: "💡 共情的核心是尝试理解，而非声称理解。承认不理解比假装理解更真诚。"
+                    },
+                    {
+                        text: "不比较痛苦：'你这不算什么，我当年...' 会让对方感觉被贬低。",
+                        explanation: "痛苦不能被比较。分享类似经历时要谨慎，避免让对方觉得自己的痛苦不重要。",
+                        firstPerson: "即使有类似经历，我也会先听完对方的，再谨慎分享我的。",
+                        tips: "💡 安慰的大忌：比较痛苦、弱化感受、急于给出解决方案。"
+                    },
+                    {
+                        text: "提供实际帮助：'我能为你做点什么具体的事吗？比如帮你带饭、陪你走走。'",
+                        explanation: "具体的帮助比抽象的语言更有用。将关心转化为可执行的动作。",
+                        firstPerson: "我会提供具体的帮助选项，让对方选择需要什么。",
+                        tips: "💡 有效安慰=情绪支持+实际帮助+持续关注"
+                    }
+                ]
+            },
+            {
+                id: 41,
+                category: "职场沟通",
+                question: "同事总是向你抱怨公司/领导/其他同事，你应该如何应对避免卷入是非？",
+                options: [
+                    {
+                        text: "中立倾听不表态：'嗯''这样啊''我明白了'，不附和也不反对。",
+                        explanation: "保持中立避免站队。用中性回应既不鼓励抱怨，也不引发冲突。",
+                        firstPerson: "我会用'嗯嗯'回应，但不发表任何实质性意见，避免被卷入。",
+                        tips: "💡 职场是非应对策略：耳朵听，嘴巴闭，不传播，不评价。"
+                    },
+                    {
+                        text: "转移话题：'说到这个，你上次说的XX项目进展怎么样了？'",
+                        explanation: "主动引导话题转向工作。用工作话题覆盖抱怨话题。",
+                        firstPerson: "一听到抱怨苗头，我就马上问工作问题，把话题拉回来。",
+                        tips: "💡 话题转移技巧：从负面话题 → 中性话题 → 正面话题，逐步引导。"
+                    },
+                    {
+                        text: "温和设限：'这些事我也不太了解，我们还是专注工作吧。'",
+                        explanation: "礼貌但清晰地表达你的边界。让对方知道你不参与这类讨论。",
+                        firstPerson: "我会直接说'这些事我不太清楚'，然后开始谈工作。",
+                        tips: "💡 职场自我保护：明确哪些话题参与，哪些话题回避，并一贯坚持。"
+                    },
+                    {
+                        text: "找借口离开：'哎呀，我正好要去开会/接电话，回头聊。'",
+                        explanation: "物理上避开是非场合。有时候离开现场是最佳选择。",
+                        firstPerson: "如果对方抱怨不停，我会说'领导找我'然后离开。",
+                        tips: "💡 职场生存智慧：有时候'逃避'不是懦弱，而是明智的自我保护。"
+                    }
+                ]
+            },
+            {
+                id: 42,
+                category: "自我保护",
+                question: "感觉自己在某段关系中总是妥协、迁就对方，如何重获平衡和尊重？",
+                options: [
+                    {
+                        text: "从小事开始说'不'：从低风险的小决定开始练习坚持自己的意见。",
+                        explanation: "重建边界从简单处开始。在小事上练习说不，为大事积累勇气和技巧。",
+                        firstPerson: "我会从'今天吃什么''看什么电影'开始练习表达自己的偏好。",
+                        tips: "💡 边界重建路径：小事坚持 → 中等事协商 → 大事坚守，逐步推进。"
+                    },
+                    {
+                        text: "明确表达偏好而非抱怨：'我更倾向于...' 而非'我不想...'。",
+                        explanation: "正面表达偏好比负面抱怨更有力量。表达你想要什么，而非不要什么。",
+                        firstPerson: "我会说'我想...'而不是'我不想...'，这样对方更容易接受。",
+                        tips: "💡 积极表达公式：我偏好... + 因为... + 你觉得呢？"
+                    },
+                    {
+                        text: "观察对方反应调整策略：如果对方尊重你的改变，继续；如果不尊重，重新评估关系。",
+                        explanation: "关系是双方的舞蹈。你的改变会引发对方的调整，观察这种调整的方向。",
+                        firstPerson: "我开始表达自己后，会观察对方的反应，这能帮我判断关系的健康度。",
+                        tips: "💡 关系健康度测试：当你开始设立边界，健康的关系会调整适应，不健康的关系会反抗攻击。"
+                    },
+                    {
+                        text: "寻求支持系统：和其他朋友讨论，获得外部视角和支持。",
+                        explanation: "外部支持能提供勇气和客观性。朋友的肯定能强化你改变的正确性。",
+                        firstPerson: "我会和信任的朋友讨论我的改变，他们的支持让我更有力量。",
+                        tips: "💡 改变需要支持：一个人改变很难，但有支持系统就容易多了。"
+                    }
+                ]
+            },
+            {
+                id: 43,
+                category: "深度社交",
+                question: "想要深入了解一个人，但不知道如何开启深度对话，应该如何引导？",
+                options: [
+                    {
+                        text: "从'故事'而非'观点'入手：'你人生中最重要的决定是什么？为什么？'",
+                        explanation: "故事比观点更能揭示一个人的本质。询问人生经历而非抽象看法。",
+                        firstPerson: "我会问'你做过最自豪的事是什么？' 对方通常很愿意分享。",
+                        tips: "💡 深度对话问题清单：最难忘的经历、最重要的决定、最大的挑战、最深的感激。"
+                    },
+                    {
+                        text: "自我暴露引导对方暴露：先分享自己的深层感受，鼓励对方也分享。",
+                        explanation: "信任引发信任。适度的自我暴露能创造安全氛围，鼓励对方也打开心扉。",
+                        firstPerson: "我会先分享一个我的小秘密或脆弱，对方往往也会愿意分享。",
+                        tips: "💡 深度对话的互惠原则：你先打开一点，对方也会打开一点，逐步深入。"
+                    },
+                    {
+                        text: "深度倾听而非表面回应：复述对方话语中的情感和核心意思，显示真正理解。",
+                        explanation: "深度倾听让说话者感到被真正理解，从而愿意分享更多深层内容。",
+                        firstPerson: "我会重复对方话中的情感词：'所以你当时感到很失望...'",
+                        tips: "💡 深度倾听技巧：听内容 + 听情感 + 听需求 + 听未说出口的话。"
+                    },
+                    {
+                        text: "创造深度对话环境：安静、私密、不被打扰的空间，足够的时间。",
+                        explanation: "环境对对话深度有巨大影响。精心安排环境能自然促进深度交流。",
+                        firstPerson: "我会选择安静的咖啡馆角落，预留充足时间，不赶时间。",
+                        tips: "💡 深度对话环境要素：私密性、舒适度、无时间压力、无外界干扰。"
+                    }
+                ]
+            },
+            {
+                id: 44,
+                category: "特殊场合",
+                question: "需要参加陌生人的聚会/活动，一个人都不认识，应该如何融入？",
+                options: [
+                    {
+                        text: "提前了解活动主题和参与者，准备相关话题。",
+                        explanation: "知识准备能增加自信。了解活动背景和参与者信息，找到切入点。",
+                        firstPerson: "我会提前查活动主题和主办方信息，准备几个相关问题。",
+                        tips: "💡 社交活动准备清单：活动主题、主办方背景、可能参与者、相关热点话题。"
+                    },
+                    {
+                        text: "早到而非晚到：早到人少压力小，还能帮助主办方准备，自然融入。",
+                        explanation: "早到能避免进入已形成的圈子。从'帮助者'角色开始，而非'闯入者'。",
+                        firstPerson: "我通常早到15分钟，帮主办方做些小事，这样就能自然融入。",
+                        tips: "💡 融入陌生场合的秘诀：早到 + 帮忙 + 微笑 + 开放式提问"
+                    },
+                    {
+                        text: "寻找同样落单的人：观察有没有其他独自一人的人，主动打招呼。",
+                        explanation: "同类相吸。同样落单的人更愿意接受社交邀请，且彼此压力都小。",
+                        firstPerson: "我会找看起来也一个人的，说'我也是一个人来的，要不一起聊聊？'",
+                        tips: "💡 寻找社交盟友：落单者 > 小团体边缘人 > 小团体中心人物，难度递增。"
+                    },
+                    {
+                        text: "设定合理目标：'我今天的目标是和3个人交换联系方式' 而非'要和所有人成为朋友'。",
+                        explanation: "具体可实现的目标能降低焦虑。小成功积累大自信。",
+                        firstPerson: "我每次只设定1-2个小目标，完成了就很满足，压力也小。",
+                        tips: "💡 社交活动目标设定：具体、可衡量、可实现、相关、有时限（SMART原则）。"
+                    }
+                ]
+            },
+            {
+                id: 45,
+                category: "心态建设",
+                question: "社交后总是反复复盘自己的表现，担心给人留下不好印象，应该如何停止这种反刍思维？",
+                options: [
+                    {
+                        text: "设定复盘时限：允许自己复盘15分钟，然后强制停止，做其他事。",
+                        explanation: "给反刍思维设定边界。有限制的思考能防止思维陷入无限循环。",
+                        firstPerson: "我会设置闹钟，时间一到就去做运动或看剧，强制转移注意力。",
+                        tips: "💡 思维管理技巧：给负面思维设定'容器'，时间一到就盖上盖子。"
+                    },
+                    {
+                        text: "写下来而非反复想：把担心写下来，往往写出来就发现没那么严重。",
+                        explanation: "外部化思维能获得新视角。写在纸上能让模糊的担忧变得具体和可控。",
+                        firstPerson: "我会把担心的事写下来，然后问自己'最坏会怎样？' 通常都没什么。",
+                        tips: "💡 担忧外化法：写下来 → 客观评估 → 寻找证据 → 制定应对方案。"
+                    },
+                    {
+                        text: "关注积极反馈：回忆对方积极的回应，而非纠结自己的小失误。",
+                        explanation: "选择性关注能重塑记忆。刻意回忆正面反馈，强化积极体验。",
+                        firstPerson: "我会专门回忆对方微笑、点头、积极回应的时刻。",
+                        tips: "💡 记忆重塑技巧：每天回忆3个社交中的积极时刻，改写大脑的社交记忆。"
+                    },
+                    {
+                        text: "接受不完美社交：'没有人是完美的，社交有瑕疵是正常的。'",
+                        explanation: "从根本上调整对社交的期待。接受不完美，才能享受社交过程。",
+                        firstPerson: "我告诉自己：'社交就像做菜，不用每道菜都完美，整体好吃就行。'",
+                        tips: "💡 社交如烹饪：不必追求每句话都完美，整体氛围愉快就是成功。"
+                    }
+                ]
+            },
+                                 {
+                id: 46,
+                category: "基础社交",
+                question: "在社交场合中，如何礼貌地结束一段对话而不显得突兀？",
+                options: [
+                    {
+                        text: "使用总结性语句并表达感谢：'今天和你聊天很愉快，学到了很多，我们下次再聊！'",
+                        explanation: "总结对话并表达愉悦，然后自然结束。这样既肯定了对方，也明确了结束意图。",
+                        firstPerson: "我会用这句话来优雅地结束对话，让对方感觉很好，同时我也能脱身。",
+                        tips: "💡 结束对话的公式：总结收获 + 表达感谢 + 展望未来"
+                    },
+                    {
+                        text: "提及接下来的安排：'我得去和另外几个朋友打个招呼，我们下次再聊。'",
+                        explanation: "给出一个合理的理由，让对方理解你需要离开。提及社交义务是一个常见的理由。",
+                        firstPerson: "如果是在聚会中，我会说要去拿食物或找其他朋友，这样很自然。",
+                        tips: "💡 合理的结束理由：社交义务（打招呼、帮忙）、个人需求（洗手间、喝水）、时间安排（约了人）。"
+                    },
+                    {
+                        text: "使用肢体语言暗示：看手表、收起手机、身体转向出口方向。",
+                        explanation: "非语言信号可以温和地传递结束意图，避免直接拒绝的尴尬。",
+                        firstPerson: "我会慢慢把身体转向出口方向，并稍微加快语速，对方通常能领会。",
+                        tips: "💡 结束对话的肢体语言：看时间、整理物品、站姿改变、减少眼神接触。"
+                    },
+                    {
+                        text: "直接但礼貌：'不好意思，我得先走了，我们改天再聊。'",
+                        explanation: "直接表达离开意愿，但加上改天再聊的承诺，减少突兀感。",
+                        firstPerson: "如果时间紧迫，我会直接说，但一定会加上'改天聊'以示友好。",
+                        tips: "💡 直接结束的技巧：真诚理由 + 表达歉意 + 未来承诺"
+                    }
+                ]
+            },
+            {
+                id: 47,
+                category: "职场沟通",
+                question: "当你需要批评同事的工作时，如何表达既能指出问题又不伤和气？",
+                options: [
+                    {
+                        text: "使用'三明治法则'：先肯定，再建议，最后鼓励。",
+                        explanation: "将批评夹在两个正面评价之间，减少对方的防御心理，更容易接受建议。",
+                        firstPerson: "我会先说做得好的地方，然后指出可以改进的点，最后再说相信他能做得更好。",
+                        tips: "💡 三明治批评法：正面 → 改进 → 正面，比例可以是3:2:3。"
+                    },
+                    {
+                        text: "用提问代替指责：'这个地方如果这样处理，会不会更好？'",
+                        explanation: "用建议和提问的方式表达，让对方感觉是在共同探讨，而非单方面批评。",
+                        firstPerson: "我通常会以提问的方式给出建议，这样对方更容易接受。",
+                        tips: "💡 提问式批评：将'你错了'转化为'我们如何能更好？'"
+                    },
+                    {
+                        text: "私下批评，公开表扬：批评只在私下进行，避免当众让人难堪。",
+                        explanation: "保护对方的面子，私下批评能减少抵触情绪，维护工作关系。",
+                        firstPerson: "我从不公开批评同事，有问题都是私下沟通，这样对方会很感激。",
+                        tips: "💡 批评的场合：一对一私下沟通 > 小范围讨论 > 公开场合，越私密越好。"
+                    },
+                    {
+                        text: "聚焦行为而非人格：'这个报告的数据有误' 而非'你太粗心了'。",
+                        explanation: "批评具体行为，不上升至人格攻击。对事不对人，减少对方的防御和反感。",
+                        firstPerson: "我会指出具体哪个行为有问题，而不评价对方这个人怎么样。",
+                        tips: "💡 有效批评的原则：具体、客观、对事不对人、有改进建议。"
+                    }
+                ]
+            },
+            {
+                id: 48,
+                category: "自我保护",
+                question: "遇到喜欢贬低别人来抬高自己的人，应该如何应对？",
+                options: [
+                    {
+                        text: "不接话不反驳：保持沉默或转移话题，不给予情绪反应。",
+                        explanation: "不提供情绪价值，对方得不到想要的反应，就会觉得无趣而停止。",
+                        firstPerson: "对于这种人，我就当没听见，继续说其他事情，不给他舞台。",
+                        tips: "💡 应对贬低者的核心：不生气、不接招、不给注意力。"
+                    },
+                    {
+                        text: "反夸对方：'你懂得真多，不过每个人都有自己的长处。'",
+                        explanation: "用赞美化解攻击，同时委婉地表达每个人都有自己的价值。",
+                        firstPerson: "我会先夸他一句，然后说别人也有优点，这样既不得罪人也表明了态度。",
+                        tips: "💡 以柔克刚：用赞美包裹不同意见，让对方无法发作。"
+                    },
+                    {
+                        text: "直接但礼貌地表达不适：'你这样说别人不太好吧？'",
+                        explanation: "温和地表达不认同，设下边界。让对方知道这种行为不被接受。",
+                        firstPerson: "如果对方说得太过分，我会直接指出这样说话不礼貌。",
+                        tips: "💡 设立语言边界：当对方越界时，温和但坚定地指出来。"
+                    },
+                    {
+                        text: "减少接触：识别这类人后，尽量减少深入交往，保持距离。",
+                        explanation: "保护自己的能量，避免被负面情绪影响。不是所有人都值得花时间相处。",
+                        firstPerson: "我会把这种人归为'消耗型'朋友，保持表面友好但减少私下接触。",
+                        tips: "💡 人际关系断舍离：识别消耗型关系，减少投入，保护自己的情绪能量。"
+                    }
+                ]
+            },
+            {
+                id: 49,
+                category: "深度社交",
+                question: "如何判断一个人是否值得深交？有哪些观察指标？",
+                options: [
+                    {
+                        text: "观察TA如何对待地位低于自己的人：服务员、保洁员等。",
+                        explanation: "一个人对弱者的态度最能反映真实人品。尊重所有人的人通常值得信赖。",
+                        firstPerson: "我特别会注意对方如何对待服务人员，这是很重要的品质测试。",
+                        tips: "💡 人品观察窗口：对服务人员的态度、对弱者的同情心、对动物的爱心。"
+                    },
+                    {
+                        text: "看TA是否守时守信：约定的事情是否按时完成，承诺是否兑现。",
+                        explanation: "可靠性和责任感是深交的基础。不守时守信的人往往以自我为中心。",
+                        firstPerson: "我会观察对方是否守时，答应的小事是否做到，这些细节很重要。",
+                        tips: "💡 可靠性测试：守时、守信、守密，这三者都达标的人通常值得信任。"
+                    },
+                    {
+                        text: "观察TA在冲突中的表现：是解决问题还是推卸责任，是对事还是对人。",
+                        explanation: "冲突是检验一个人成熟度的试金石。能理性处理冲突的人更适合深交。",
+                        firstPerson: "如果看到对方如何处理冲突，我就能判断TA的情绪管理能力和人品。",
+                        tips: "💡 冲突反应观察：情绪控制力、解决问题能力、是否人身攻击、是否愿意妥协。"
+                    },
+                    {
+                        text: "看TA是否双向付出：友谊是相互的，单方面付出不可持续。",
+                        explanation: "健康的关系需要双向流动。观察对方是否也会主动关心你、帮助你。",
+                        firstPerson: "我会注意对方是否也会主动联系我、关心我，而不仅仅是我单向付出。",
+                        tips: "💡 关系平衡指标：主动联系频率、关心程度、付出意愿、分享深度。"
+                    }
+                ]
+            },
+            {
+                id: 50,
+                category: "特殊场合",
+                question: "在商务宴请中，应该如何点菜才能兼顾各方口味和礼仪？",
+                options: [
+                    {
+                        text: "询问忌口和偏好：'大家有什么忌口吗？' '有特别想吃的菜吗？'",
+                        explanation: "主动询问显示周到和尊重。了解忌口避免尴尬，了解偏好增加满意度。",
+                        firstPerson: "点菜前我一定会问忌口，这是最基本的尊重。",
+                        tips: "💡 点菜第一步：问忌口（宗教、过敏、口味）→ 问偏好 → 再搭配。"
+                    },
+                    {
+                        text: "荤素搭配，口味多样：点菜时考虑荤素、冷热、口味（酸甜苦辣咸）的平衡。",
+                        explanation: "一桌菜要有整体感，照顾不同口味需求。多样性能让每个人都有选择。",
+                        firstPerson: "我会点一些清淡的、一些重口的，有荤有素，有冷有热。",
+                        tips: "💡 点菜搭配原则：荤素6:4，冷热3:7，口味覆盖不同偏好。"
+                    },
+                    {
+                        text: "考虑菜品寓意：选择吉祥菜名，避免不雅或忌讳的菜。",
+                        explanation: "商务场合讲究好兆头。选择寓意吉祥的菜品，避免触犯文化忌讳。",
+                        firstPerson: "我会点一些名字好听的菜，比如'锦绣前程''年年有余'。",
+                        tips: "💡 商务宴请菜名忌讳：避免'散''碎''死''亏'等不吉利字眼。"
+                    },
+                    {
+                        text: "让客人先点，最后补充：请最重要的客人点一两道菜，然后你来补充完整。",
+                        explanation: "既尊重客人，又掌握主动权。客人点的菜显示偏好，你补充的菜控制预算和搭配。",
+                        firstPerson: "我会请主客点一两个菜，然后我根据搭配需要补充其他菜。",
+                        tips: "💡 点菜权分配：主客点特色菜，副客点一两个，主人点其他并控制总量。"
+                    }
+                ]
+            },
+            {
+                id: 51,
+                category: "心态建设",
+                question: "如何培养'被讨厌的勇气'，不再过度在意别人的看法？",
+                options: [
+                    {
+                        text: "课题分离：区分哪些是自己的事，哪些是别人的事。别人的看法是别人的事。",
+                        explanation: "阿德勒心理学核心概念。你无法控制别人怎么想，但可以控制自己怎么做。",
+                        firstPerson: "我会问自己：'这是谁的课题？' 如果是别人的课题，我就不去烦恼。",
+                        tips: "💡 课题分离练习：当在意别人看法时，问'这是谁的课题？' 然后只专注自己的课题。"
+                    },
+                    {
+                        text: "接受不可能让所有人喜欢：'有人喜欢我，有人不喜欢我，这很正常。'",
+                        explanation: "认知调整：认识到被一些人讨厌是不可避免的，这是人际关系的常态。",
+                        firstPerson: "我告诉自己：'我不是人民币，不可能人人都喜欢。' 这样想就释然了。",
+                        tips: "💡 人际关系真相：你不可能被所有人喜欢，也不需要被所有人喜欢。"
+                    },
+                    {
+                        text: "明确自己的核心价值观：知道自己最看重什么，就不会轻易被他人意见动摇。",
+                        explanation: "建立内在评价体系。当你有清晰的价值标准，外部评价的影响就会降低。",
+                        firstPerson: "我写下了自己的核心价值观，当我做符合这些价值观的事时，就不在乎别人怎么看了。",
+                        tips: "💡 建立内在评价体系：写下你的核心价值观，以此为标准评价自己，而非他人评价。"
+                    },
+                    {
+                        text: "从小事开始练习：先在一些低风险的事情上坚持自己的选择，不因他人看法改变。",
+                        explanation: "勇气需要锻炼。从小的决定开始，逐步建立'坚持自我'的肌肉记忆。",
+                        firstPerson: "我从穿自己喜欢的衣服开始，即使别人说不好看，我也坚持。",
+                        tips: "💡 勇气锻炼路径：小事坚持 → 中等事坚持 → 大事坚持，逐步升级。"
+                    }
+                ]
+            },
+            {
+                id: 52,
+                category: "基础社交",
+                question: "如何在短时间内记住新认识的人的名字和基本信息？",
+                options: [
+                    {
+                        text: "重复对方的名字：在对话中多次使用对方的名字。",
+                        explanation: "重复能加强记忆。在打招呼、提问、告别时都使用对方的名字。",
+                        firstPerson: "我会在对话中刻意使用对方的名字，比如'XX，你说得对'。",
+                        tips: "💡 记名字技巧：见面时重复一次，对话中用2-3次，告别时再用一次。"
+                    },
+                    {
+                        text: "联想记忆法：将名字与特征、谐音、图像联系起来。",
+                        explanation: "创造关联记忆点。将抽象的名字转化为具体的图像或故事。",
+                        firstPerson: "如果对方叫'李想'，我会联想'理想'，然后想象一个有理想的人。",
+                        tips: "💡 联想记忆：名字谐音、外貌特征、职业关联、有趣故事。"
+                    },
+                    {
+                        text: "当场记录：在对方同意的情况下，在手机备忘录记下关键信息。",
+                        explanation: "好记性不如烂笔头。当场记录最准确，也显示你的重视。",
+                        firstPerson: "我会说'我记性不好，能记一下你的信息吗？' 然后当场记录。",
+                        tips: "💡 记录技巧：姓名 + 特征 + 共同点 + 下次见面可聊的话题。"
+                    },
+                    {
+                        text: "及时复习：见面后当天内回顾对方信息，强化记忆。",
+                        explanation: "记忆曲线原理。初次见面后的24小时内是记忆关键期。",
+                        firstPerson: "见完面回家后，我会在手机里整理今天认识的人的信息。",
+                        tips: "💡 记忆强化：见面后10分钟、1小时、当天晚上各复习一次，记忆效果最佳。"
+                    }
+                ]
+            },
+            {
+                id: 53,
+                category: "职场沟通",
+                question: "如何优雅地提出加薪请求，既不显得冒犯又提高成功率？",
+                options: [
+                    {
+                        text: "准备充分的数据：展示你的工作成果、市场薪资水平、对公司贡献。",
+                        explanation: "用事实和数据说话。展示你的价值，让加薪请求有理有据。",
+                        firstPerson: "我会准备一个文档，列出我的关键成就和行业薪资数据。",
+                        tips: "💡 加薪谈判准备：个人贡献数据、市场薪资报告、未来价值计划。"
+                    },
+                    {
+                        text: "选择合适的时机：在公司业绩好、你刚完成重要项目后提出。",
+                        explanation: "时机影响成功率。选择公司和你个人都处于上升期的时候。",
+                        firstPerson: "我会在完成一个大项目并获得好评后，找领导谈加薪。",
+                        tips: "💡 加薪最佳时机：业绩评估期、重大项目成功后、公司盈利期、你的不可替代性最高时。"
+                    },
+                    {
+                        text: "用'我们'而非'我'：'我希望我的成长能与公司发展同步' 而非'我要加薪'。",
+                        explanation: "将个人需求与公司利益绑定。显示你的成长对公司也有利。",
+                        firstPerson: "我会说'我希望能为公司创造更多价值，同时也能获得相应的回报'。",
+                        tips: "💡 加薪话术：强调共赢，而非单方面索取。"
+                    },
+                    {
+                        text: "准备备选方案：如果加薪不被批准，提出其他补偿方式（培训、晋升机会等）。",
+                        explanation: "显示灵活性，也给领导更多选择。有时非金钱补偿也能接受。",
+                        firstPerson: "如果加薪不行，我会问是否能增加培训机会或缩短晋升时间。",
+                        tips: "💡 谈判策略：首选方案（加薪） → 次选方案（其他福利） → 未来承诺（明确下次评估时间）。"
+                    }
+                ]
+            },
+            {
+                id: 54,
+                category: "自我保护",
+                question: "如何识别并远离'能量吸血鬼'——那些总是消耗你情绪能量的人？",
+                options: [
+                    {
+                        text: "观察自己的感受：和TA相处后是感到充实还是疲惫？",
+                        explanation: "你的身体感受是最真实的信号。能量吸血鬼会让你感到精疲力尽。",
+                        firstPerson: "我会注意和某人相处后的感受，如果总是很累，我就会警觉。",
+                        tips: "💡 能量检测：相处后感到平静/愉快 → 能量给予者；感到疲惫/烦躁 → 能量吸血鬼。"
+                    },
+                    {
+                        text: "注意TA的对话模式：是否总是抱怨、诉苦、传播负面情绪？",
+                        explanation: "持续的负面情绪输出是能量吸血鬼的典型特征。他们很少提供积极情绪价值。",
+                        firstPerson: "如果一个人总是抱怨，从不分享积极事物，我就会保持距离。",
+                        tips: "💡 对话内容分析：积极话题 vs 消极话题，解决问题 vs 单纯抱怨，双向交流 vs 单向倾倒。"
+                    },
+                    {
+                        text: "看TA是否尊重你的边界：是否总是不请自来地占用你的时间和情绪？",
+                        explanation: "能量吸血鬼往往缺乏边界感，认为你有义务满足他们的情感需求。",
+                        firstPerson: "我会测试边界：如果我说'我现在很忙'，对方是否理解并尊重？",
+                        tips: "💡 边界测试：当你设立边界时，健康的人会尊重，能量吸血鬼会无视或生气。"
+                    },
+                    {
+                        text: "逐步疏远而非突然断绝：减少接触频率，缩短对话时间，不深入交流。",
+                        explanation: "保护自己不被反噬。突然断绝可能引发对方激烈反应，逐步疏远更安全。",
+                        firstPerson: "我会慢慢减少回复频率，从每天到每周，让对方逐渐适应。",
+                        tips: "💡 远离能量吸血鬼：减少接触 → 简化交流 → 保持礼貌但疏远 → 完全退出。"
+                    }
+                ]
+            },
+            {
+                id: 55,
+                category: "深度社交",
+                question: "如何建立持久的友谊，避免朋友随着时间流逝而疏远？",
+                options: [
+                    {
+                        text: "定期保持联系：即使不常见面，也通过微信、电话等方式保持互动。",
+                        explanation: "频率比时长更重要。定期短联系比偶尔长联系更能维持关系。",
+                        firstPerson: "我会设置提醒，每月主动联系重要朋友一次，哪怕只是简单问候。",
+                        tips: "💡 友谊维持公式：定期联系（每月1-2次）+ 深度交流（每季度1次）+ 共同经历（每年1-2次）。"
+                    },
+                    {
+                        text: "创造共同经历：一起旅行、学习新技能、完成某个项目。",
+                        explanation: "共同经历创造共同记忆，是友谊的黏合剂。新鲜体验能让友谊保持活力。",
+                        firstPerson: "我会和朋友约定每年至少一起旅行一次，创造新的共同记忆。",
+                        tips: "💡 友谊保鲜秘诀：不断创造新的共同经历，避免只回忆过去。"
+                    },
+                    {
+                        text: "允许关系自然演变：接受朋友在不同人生阶段有不同的重心和需求。",
+                        explanation: "友谊不是一成不变的。适应彼此的变化，调整相处模式，关系才能持久。",
+                        firstPerson: "当朋友结婚生子后，我接受我们见面减少，但保持精神上的连接。",
+                        tips: "💡 友谊生命周期：密切期 → 调整期 → 稳定期，每个阶段需要不同的投入方式。"
+                    },
+                    {
+                        text: "真诚关心对方的生活：记住对方的重要日子，关注TA的成长和变化。",
+                        explanation: "持续的关心让朋友感到被重视。细节处的用心最能维系感情。",
+                        firstPerson: "我会记下朋友的生日和重要纪念日，每年都送上祝福。",
+                        tips: "💡 深度关心的表现：记住细节、主动询问近况、在困难时提供支持、为成功真诚高兴。"
+                    }
+                ]
+            },
+            {
+                id: 56,
+                category: "特殊场合",
+                question: "在面试中，当被问到'你的缺点是什么'，应该如何回答？",
+                options: [
+                    {
+                        text: "说一个真实的但正在改进的缺点，并展示你的改进行动。",
+                        explanation: "真诚但积极。选择不影响核心岗位要求的缺点，强调你的改进意识和行动。",
+                        firstPerson: "我会说'我有时过于注重细节，但现在我会设定时间限制，确保效率'。",
+                        tips: "💡 缺点回答公式：真实缺点 + 负面影响认知 + 改进措施 + 已有进步"
+                    },
+                    {
+                        text: "将缺点转化为优点：'我有时工作太投入，会忘记时间。'",
+                        explanation: "选择看似缺点实为优点的特质。但要注意不能显得虚假或自夸。",
+                        firstPerson: "我会说'我对自己要求比较高，有时会给团队带来压力，正在学习放松'。",
+                        tips: "💡 缺点转化的技巧：选择与岗位相关的'优点缺点'，并显示自我觉察。"
+                    },
+                    {
+                        text: "提及已克服的缺点：'我曾经不擅长公开演讲，但通过训练现在已经改善很多。'",
+                        explanation: "展示你的成长能力。用过去的缺点衬托现在的进步，显示学习能力。",
+                        firstPerson: "我会讲一个我已经克服的缺点，并展示我如何克服的。",
+                        tips: "💡 讲缺点的最佳结构：过去有缺点 → 意识到问题 → 采取行动 → 现在有改善 → 未来会更好"
+                    },
+                    {
+                        text: "避开致命缺点：不说与岗位核心能力相冲突的缺点。",
+                        explanation: "战略性选择。会计不说粗心，销售不说内向，程序员不说不爱学习。",
+                        firstPerson: "我绝对不会说影响岗位核心要求的缺点，而是选一个可接受的。",
+                        tips: "💡 面试禁忌缺点：团队合作差、不守时、学习能力弱、责任心不强等通用负面品质。"
+                    }
+                ]
+            },
+            {
+                id: 57,
+                category: "心态建设",
+                question: "如何克服在异性面前的紧张感，自然地进行交流？",
+                options: [
+                    {
+                        text: "将对方视为普通人而非'异性'：关注共同点而非性别差异。",
+                        explanation: "去特殊化能减少紧张。提醒自己对方也是普通人，有类似的喜怒哀乐。",
+                        firstPerson: "我会想'TA也就是个普通人，会吃饭睡觉上班，没什么特别的'。",
+                        tips: "💡 去特殊化练习：列出你和对方的5个共同点（都是人、都要工作、都有爱好等）。"
+                    },
+                    {
+                        text: "准备一些通用话题：兴趣爱好、近期热点、工作学习等中性话题。",
+                        explanation: "有准备就不慌张。准备安全话题库，避免因紧张而大脑空白。",
+                        firstPerson: "我会准备几个万能话题，这样无论和谁聊都有话可说。",
+                        tips: "💡 异性聊天安全话题：电影音乐、旅行经历、兴趣爱好、工作学习（避免隐私和敏感话题）。"
+                    },
+                    {
+                        text: "练习眼神接触：从短时间开始，逐步增加，直到能自然对视。",
+                        explanation: "眼神接触能传递自信，也能帮助你适应对方的存在。从易到难练习。",
+                        firstPerson: "我开始练习看对方眼睛3秒，然后看别处，再回来，慢慢延长。",
+                        tips: "💡 眼神接触练习：看对方眼睛 → 看鼻子 → 看嘴巴 → 回到眼睛，循环进行。"
+                    },
+                    {
+                        text: "接受紧张是正常的：'紧张说明我在意，这是好事。'",
+                        explanation: "认知重构：不把紧张视为问题，而是视为在乎的表现。接纳紧张，它反而会减轻。",
+                        firstPerson: "我告诉自己'紧张很正常，说明我重视这次交流'，这样就不那么紧张了。",
+                        tips: "💡 紧张管理：承认紧张 → 正常化紧张 → 与紧张共处 → 专注对话内容。"
+                    }
+                ]
+            },
+            {
+                id: 58,
+                category: "基础社交",
+                question: "如何让自己在社交场合中看起来更自信、更有吸引力？",
+                options: [
+                    {
+                        text: "改善肢体语言：挺直背部、放松肩膀、保持眼神接触、适度微笑。",
+                        explanation: "肢体语言影响他人感知，也影响自我感受。自信的姿势会带来自信的感觉。",
+                        firstPerson: "我会有意识地调整姿势，挺胸抬头，这样感觉确实更自信了。",
+                        tips: "💡 自信肢体语言：开放姿势（不交叉手臂）、放松姿态、平稳手势、适中语速。"
+                    },
+                    {
+                        text: "专注倾听而非自我表现：认真听对方说话，给予适当回应。",
+                        explanation: "好的倾听者往往更受欢迎。专注对方能让对话更深入，你也更放松。",
+                        firstPerson: "当我专注于理解对方时，就不那么在意自己表现得如何了，反而更自然。",
+                        tips: "💡 倾听的魅力：专注的眼神、适当的点头、简短的回应、深入的提问。"
+                    },
+                    {
+                        text: "准备一些个人故事：有趣、适当、能展现你特点的故事。",
+                        explanation: "故事比观点更容易让人记住你。准备几个精心打磨的故事，需要时分享。",
+                        firstPerson: "我有3个经典个人故事，在不同场合分享，效果都很好。",
+                        tips: "💡 个人故事要素：真实、有趣、有冲突、有成长、有共鸣点。"
+                    },
+                    {
+                        text: "做真实的自己：不刻意模仿他人，展示真实的兴趣和观点。",
+                        explanation: "真实最有吸引力。人们能感知到真实与伪装的差别，真实的人更有魅力。",
+                        firstPerson: "我现在更愿意展示真实的自己，包括一些小缺点，反而更受欢迎。",
+                        tips: "💡 真实的魅力：一致的言行、适当的脆弱、独特的观点、真诚的兴趣。"
+                    }
+                ]
+            },
+            {
+                id: 59,
+                category: "职场沟通",
+                question: "如何应对职场中的年龄歧视（无论你是偏年轻还是偏年长）？",
+                options: [
+                    {
+                        text: "用能力证明自己：通过工作成果展示你的价值，而非争论年龄问题。",
+                        explanation: "事实胜于雄辩。用出色的工作表现让年龄偏见不攻自破。",
+                        firstPerson: "我会专注于把工作做到最好，用结果证明年龄不是能力的决定因素。",
+                        tips: "💡 应对偏见的核心策略：不争论偏见本身，用事实和成果证明偏见错误。"
+                    },
+                    {
+                        text: "主动沟通年龄优势：年轻强调学习能力、创新思维；年长强调经验、稳定性。",
+                        explanation: "将年龄特点转化为优势。不同年龄段有不同的价值，主动展示你的独特价值。",
+                        firstPerson: "作为年轻人，我会强调我能快速学习新技术，适应变化。",
+                        tips: "💡 年龄优势转换：年轻人=活力、学习力、创新；年长者=经验、稳重、人脉。"
+                    },
+                    {
+                        text: "建立跨年龄关系：主动与不同年龄同事合作，展示你的协作能力。",
+                        explanation: "通过实际合作打破刻板印象。展示你能与不同年龄段的人有效合作。",
+                        firstPerson: "我会主动邀请不同年龄的同事一起工作，展示我的适应性和合作精神。",
+                        tips: "💡 跨代合作要点：尊重差异、学习互补、沟通透明、目标一致。"
+                    },
+                    {
+                        text: "幽默化解：对年龄相关的玩笑一笑置之，或幽默回应。",
+                        explanation: "用幽默显示自信和大度。不过度敏感，也不被动接受，用幽默巧妙回应。",
+                        firstPerson: "如果有人拿年龄开玩笑，我会说'年龄只是数字，能力才是关键'，然后微笑。",
+                        tips: "💡 幽默回应技巧：承认事实 + 转移焦点 + 展示自信 + 保持轻松。"
+                    }
+                ]
+            },
+            {
+                id: 60,
+                category: "自我保护",
+                question: "如何识别并应对情感操控（PUA）？",
+                options: [
+                    {
+                        text: "注意是否总是你在妥协：健康的关系是相互妥协，不是单方面让步。",
+                        explanation: "情感操控者往往让你觉得总是你在犯错、你在让步。记录妥协频率，判断是否平衡。",
+                        firstPerson: "我会留意在一段关系中，是不是总是我在调整自己适应对方。",
+                        tips: "💡 关系健康度检查：妥协比例是否大致平衡？决定权是否共享？错误是否共同承担？"
+                    },
+                    {
+                        text: "观察对方是否贬低你：通过贬低你的价值让你产生依赖。",
+                        explanation: "情感操控的常见手段：先贬低你，让你自我怀疑，再给予少量肯定，让你渴望认可。",
+                        firstPerson: "如果对方总说我'不够好''除了TA没人会喜欢我'，我就会警觉。",
+                        tips: "💡 情感操控信号：频繁批评、否定你的价值、孤立你的人际关系、情感勒索。"
+                    },
+                    {
+                        text: "相信自己的感受：如果一段关系让你总是感到焦虑、自卑、痛苦，那就是问题。",
+                        explanation: "你的感受是最真实的警报器。健康的关系应该让你感到平静、安全、成长。",
+                        firstPerson: "我现在相信，如果一段关系让我持续感到痛苦，那一定有问题，无论对方说什么。",
+                        tips: "💡 关系感受检测：焦虑/平静？自卑/自信？压抑/自由？消耗/滋养？"
+                    },
+                    {
+                        text: "寻求外部视角：向信任的朋友或家人描述关系模式，听取客观意见。",
+                        explanation: "当局者迷。外部视角能帮助你识别可能忽视的操控模式。",
+                        firstPerson: "当我怀疑时，我会向最好的朋友描述我们的相处细节，听取她的看法。",
+                        tips: "💡 外部视角求助：选择理性、关心你、有健康关系经验的人咨询。"
+                    }
+                ]
+            },
+           {
+                id: 61,
+                category: "深度社交",
+                question: "如何向朋友表达关心和支持，而不让对方感到压力或被同情？",
+                options: [
+                    {
+                        text: "用'我注意到...'开头：'我注意到你最近似乎有些疲惫，想聊聊吗？'",
+                        explanation: "从观察出发而非假设，给予对方选择权。这样的关心是邀请而非侵入。",
+                        firstPerson: "我会从具体观察开始，然后询问而非直接帮助，让对方感到被看见但自由。",
+                        tips: "💡 关心的艺术：观察 → 表达看见 → 给予选择 → 尊重决定"
+                    },
+                    {
+                        text: "提供具体帮助：'我这周五有空，可以帮你照顾孩子/带饭/处理杂事。'",
+                        explanation: "具体提议比泛泛的'需要帮助吗？'更有用。对方更容易接受明确的帮助。",
+                        firstPerson: "我会提供很具体的帮助选项，让对方容易说'好'或'不用'。",
+                        tips: "💡 有效帮助公式：具体行动 + 明确时间 + 易于接受/拒绝"
+                    },
+                    {
+                        text: "分享类似经历而非说教：'我去年也经历过类似情况，当时我是这样处理的...'",
+                        explanation: "分享经历能建立共鸣，同时避免'你应该...'的说教感。",
+                        firstPerson: "我会分享自己的经历而非建议，这样对方能从中提取对自己有用的部分。",
+                        tips: "💡 支持性分享：经历而非建议，选项而非答案，可能性而非确定性"
+                    },
+                    {
+                        text: "定期但不过度关注：'记得我在这里，需要时随时找我。' 然后正常互动。",
+                        explanation: "持续但不过度的存在感。让对方知道你关心但不会过度干涉TA的生活。",
+                        firstPerson: "我会定期发个简单问候，但不追问进展，保持适度距离的关心。",
+                        tips: "💡 长期关心策略：定期签到 + 不过度追问 + 持续可用 + 正常相处"
+                    }
+                ]
+            },
+            {
+                id: 62,
+                category: "特殊场合",
+                question: "在线上会议中，如何让自己发言更有影响力，避免被忽视？",
+                options: [
+                    {
+                        text: "提前发送议程和材料：让大家提前了解你的内容，开会时直接进入重点。",
+                        explanation: "提前准备能让你的发言更有分量。与会者有准备，更容易理解和重视你的观点。",
+                        firstPerson: "我会提前24小时发送相关材料，这样我的发言就会成为讨论的基础。",
+                        tips: "💡 线上会议影响力：提前准备 > 即时反应，书面材料 > 口头表达，数据 > 观点"
+                    },
+                    {
+                        text: "使用视频和清晰音频：打开摄像头，确保声音清晰，创造'在场感'。",
+                        explanation: "视觉和听觉质量直接影响注意力。清晰的视频和音频让你更'真实'和可信。",
+                        firstPerson: "我投资了一个好的麦克风和摄像头，线上会议中明显感觉更被重视。",
+                        tips: "💡 线上存在感三要素：清晰视频、优质音频、稳定网络"
+                    },
+                    {
+                        text: "结构化发言：'关于XX问题，我有三点看法：第一...第二...第三...'",
+                        explanation: "结构化的发言更易理解和记忆。明确的框架能帮助听众跟上你的思路。",
+                        firstPerson: "我会用'三点法'组织发言，这样逻辑清晰，别人也容易记住。",
+                        tips: "💡 线上发言结构：总述观点 → 分点阐述 → 总结建议 → 邀请反馈"
+                    },
+                    {
+                        text: "主动引导讨论：'我注意到大家对这个点有疑问，我补充一些信息...'",
+                        explanation: "主动介入和引导显示领导力。在关键时刻发言，解决集体困惑。",
+                        firstPerson: "我会留意讨论的卡点，然后主动提供信息或框架，推动会议前进。",
+                        tips: "💡 线上会议领导力：观察讨论痛点 → 提供解决方案 → 引导决定 → 总结共识"
+                    }
+                ]
+            },
+            {
+                id: 63,
+                category: "心态建设",
+                question: "如何培养'钝感力'，不过度敏感于他人的言行？",
+                options: [
+                    {
+                        text: "区分事实和解读：'TA说我很慢'是事实，'TA讨厌我'是我的解读。",
+                        explanation: "敏感往往源于过度解读。练习区分客观事实和主观解读，只对事实反应。",
+                        firstPerson: "我会问自己：'这是事实还是我的解读？' 通常发现很多是解读。",
+                        tips: "💡 事实vs解读练习：写下事实（客观描述），写下解读（你的理解），对比差异。"
+                    },
+                    {
+                        text: "给他人'无罪推定'：假设他人无意伤害，除非有明确证据。",
+                        explanation: "将默认假设从'TA想伤害我'调整为'TA可能没注意到/没恶意'。",
+                        firstPerson: "我现在默认别人不是故意的，除非有三次以上同样情况。",
+                        tips: "💡 人际认知调整：从'别人针对我'到'别人有自己的处境和局限'"
+                    },
+                    {
+                        text: "扩大注意力范围：关注整体关系而非单次互动。",
+                        explanation: "不过度放大单次事件。看长期模式，一两次不愉快在好关系中很正常。",
+                        firstPerson: "我会回顾整体关系，如果大部分是好的，就不纠结某次不好的互动。",
+                        tips: "💡 关系整体观：看森林而非树木，看长期而非瞬间，看模式而非个案"
+                    },
+                    {
+                        text: "练习延迟反应：感受到伤害时，等24小时再决定如何回应。",
+                        explanation: "时间能提供新视角。延迟反应能避免情绪化回应，看到更多可能性。",
+                        firstPerson: "现在我受到冒犯会等一天再回应，通常发现根本不需要回应。",
+                        tips: "💡 情绪反应延迟：感受情绪 → 暂停反应 → 时间沉淀 → 理性选择"
+                    }
+                ]
+            },
+            {
+                id: 64,
+                category: "基础社交",
+                question: "如何礼貌地指出朋友的错误或不当行为，而不伤害友谊？",
+                options: [
+                    {
+                        text: "私下一对一沟通：永远不在公开场合批评朋友。",
+                        explanation: "保护朋友的面子是最重要的。私下沟通能最大程度减少防御和尴尬。",
+                        firstPerson: "我绝不当众批评朋友，有问题都是私下说，这样朋友更容易接受。",
+                        tips: "💡 朋友批评原则：私下 > 小范围 > 公开，隐私程度与接受程度成正比"
+                    },
+                    {
+                        text: "用'I语言'表达：'当你XX时，我感到XX，因为XX。'",
+                        explanation: "聚焦你的感受而非对方的错误。减少指责感，增加对方理解的可能性。",
+                        firstPerson: "我会说'当你迟到时，我感到着急，因为担心你出事'而不是'你又迟到'。",
+                        tips: "💡 I语言公式：当（事实）... 我感受（情绪）... 因为（影响）... 我希望（请求）..."
+                    },
+                    {
+                        text: "先肯定再建议：'我知道你本意是好的，不过这样做可能会...'",
+                        explanation: "从肯定动机开始，再指出行为问题。区分动机和效果，保护对方好意。",
+                        firstPerson: "我会先肯定朋友的出发点，再温和指出可能的问题。",
+                        tips: "💡 批评朋友的三明治：肯定动机 → 指出问题 → 表达信任"
+                    },
+                    {
+                        text: "给予对方解释机会：'是不是有什么特殊情况？' 先询问再判断。",
+                        explanation: "避免武断判断。给予解释空间，可能对方有合理原因。",
+                        firstPerson: "我会先问'是不是发生了什么？' 而不是直接认为对方不对。",
+                        tips: "💡 沟通前提假设：每个人都在尽自己所能，如果有问题，可能有我不知道的原因"
+                    }
+                ]
+            },
+            {
+                id: 65,
+                category: "职场沟通",
+                question: "如何向上管理，让领导更了解并支持你的工作？",
+                options: [
+                    {
+                        text: "定期主动汇报：每周/每月主动向领导汇报进展、成果和需要支持的地方。",
+                        explanation: "主动汇报建立信任和可见度。让领导了解你的工作，也展示你的主动性。",
+                        firstPerson: "我每周五会发一封简短的工作周报给领导，效果非常好。",
+                        tips: "💡 向上汇报频率：重要项目每日简短汇报，常规工作每周汇总，整体进展每月总结"
+                    },
+                    {
+                        text: "理解领导的工作重点：了解领导最关心什么，将你的工作与之对齐。",
+                        explanation: "将你的工作与领导的目标连接。领导更可能支持那些帮助TA达成目标的工作。",
+                        firstPerson: "我会观察领导在各种会议中强调什么，然后调整我的工作重点。",
+                        tips: "💡 对齐领导目标：了解KPI → 理解优先事项 → 调整工作重点 → 展示关联贡献"
+                    },
+                    {
+                        text: "提供解决方案而非问题：带着至少两个解决方案见领导。",
+                        explanation: "显示你的思考深度和解决问题能力。让领导做选择题而非问答题。",
+                        firstPerson: "遇到问题我会先想几个解决方案，然后带着方案去请教领导选择。",
+                        tips: "💡 向上沟通原则：问题 + 分析 + 方案A/B + 建议 + 所需支持"
+                    },
+                    {
+                        text: "寻求反馈并行动：主动询问'我可以如何改进？' 然后落实反馈。",
+                        explanation: "显示学习意愿和成长心态。根据反馈改进能让领导看到你的进步和重视。",
+                        firstPerson: "我会定期请领导给反馈，并展示我如何根据反馈改进。",
+                        tips: "💡 反馈循环：寻求反馈 → 感谢反馈 → 制定改进计划 → 展示改进 → 再次寻求反馈"
+                    }
+                ]
+            },
+            {
+                id: 66,
+                category: "自我保护",
+                question: "如何应对'情感吸血鬼'——那些总是索取情绪支持却很少回报的人？",
+                options: [
+                    {
+                        text: "设定情绪边界：'我现在情绪能量有限，可能没法给你最好的支持。'",
+                        explanation: "诚实表达你的状态，设下合理边界。保护自己的情绪能量不是自私。",
+                        firstPerson: "当我自己状态不好时，我会直接说'我今天可能没法很好倾听'。",
+                        tips: "💡 情绪边界公式：承认自己状态 + 表达支持意愿 + 说明限制 + 提供替代方案"
+                    },
+                    {
+                        text: "引导对方解决问题：'你觉得可以怎么做？''你希望我如何支持你？'",
+                        explanation: "将情绪支持转化为问题解决。避免陷入纯粹的情绪倾倒，引导对方思考行动。",
+                        firstPerson: "当朋友不停抱怨时，我会问'你希望我怎么帮你？' 或'你觉得下一步怎么办？'",
+                        tips: "💡 支持转化：情绪倾听 → 情绪确认 → 问题定义 → 解决方案探讨 → 行动支持"
+                    },
+                    {
+                        text: "限制支持时间：'我有20分钟可以专心听你说，之后有个会议。'",
+                        explanation: "设定明确的时间边界。有限的时间能让倾诉更聚焦，也保护你的精力。",
+                        firstPerson: "我会提前说好有多少时间，这样对方会精简内容，我也能控制消耗。",
+                        tips: "💡 时间边界技巧：提前说明时长 → 中途提醒时间 → 准时结束 → 约定后续（如需）"
+                    },
+                    {
+                        text: "鼓励专业帮助：'这个问题可能超出我的能力，考虑找专业人士聊聊？'",
+                        explanation: "识别超出朋友支持范围的问题。建议专业帮助是真正为对方好。",
+                        firstPerson: "如果问题严重或反复，我会建议心理咨询，并提供一些资源。",
+                        tips: "💡 何时建议专业帮助：问题持续数月、影响日常生活、涉及创伤、朋友支持无效时"
+                    }
+                ]
+            },
+            {
+                id: 67,
+                category: "深度社交",
+                question: "如何在保持真实自我的同时，适应不同的社交场合和人群？",
+                options: [
+                    {
+                        text: "区分核心自我和适应行为：保持核心价值观，灵活调整表达方式。",
+                        explanation: "真实自我是分层的。核心价值不变，但表达方式和行为可以根据场合调整。",
+                        firstPerson: "我坚守诚实、善良等核心价值，但说话方式会根据对象调整。",
+                        tips: "💡 真实自我的层次：核心价值观（不变） → 性格特点（相对稳定） → 行为方式（灵活调整）"
+                    },
+                    {
+                        text: "找到不同场合的'舒适角色'：在正式场合是'专业者'，在朋友中是'倾听者'等。",
+                        explanation: "为自己在不同场合设定一个舒适的角色身份。角色是自我的延伸，不是伪装。",
+                        firstPerson: "我在不同场合有不同的'角色皮肤'，但内核都是我自己。",
+                        tips: "💡 角色适应法：分析场合需求 → 选择匹配角色 → 调整行为模式 → 保持核心真实"
+                    },
+                    {
+                        text: "准备社交'面具'而非'伪装'：轻度调整行为，但不违背本心。",
+                        explanation: "适度的社交调整就像穿适合场合的衣服，不是伪装人格。",
+                        firstPerson: "我把社交调整看作'礼貌的服装'，穿脱自如，不改变我是谁。",
+                        tips: "💡 健康社交面具：轻度行为调整、不违背价值观、可随时卸下、知道何时卸下"
+                    },
+                    {
+                        text: "寻找'同类人聚集地'：在不同圈子中寻找与你价值观相似的人。",
+                        explanation: "在每个社交圈中找到能让你做真实自我的人，建立安全角落。",
+                        firstPerson: "即使在不太适应的场合，我也会寻找一两个感觉同类的人互动。",
+                        tips: "💡 社交场合生存策略：找到同类人 → 建立小连接 → 逐步扩展 → 保持安全基地"
+                    }
+                ]
+            },
+            {
+                id: 68,
+                category: "特殊场合",
+                question: "如何在网络社交（朋友圈、微博等）中展现自己，既真实又不暴露过多隐私？",
+                options: [
+                    {
+                        text: "分享兴趣爱好而非私生活：发读书、电影、美食、旅行见闻等。",
+                        explanation: "兴趣爱好是安全的自我展示领域。既能体现个性，又不涉及敏感隐私。",
+                        firstPerson: "我主要分享我喜欢的书、电影和旅行照片，不分享家庭和个人细节。",
+                        tips: "💡 安全分享清单：兴趣爱好、学习心得、工作成就（适度）、公共活动、无害趣事"
+                    },
+                    {
+                        text: "设置分组可见：不同内容对家人、朋友、同事、陌生人设置不同可见度。",
+                        explanation: "利用社交媒体的分组功能。根据关系亲疏控制信息暴露程度。",
+                        firstPerson: "我会精心设置分组，工作内容同事可见，个人生活仅好友可见。",
+                        tips: "💡 分组策略：家人组（家庭事务）、密友组（个人情绪）、同事组（工作相关）、所有人组（公共内容）"
+                    },
+                    {
+                        text: "延迟分享：当天发生的事情隔几天再分享，降低实时性和暴露度。",
+                        explanation: "时间延迟增加安全性。隔几天分享既保持了分享欲，又减少了被追踪的风险。",
+                        firstPerson: "我通常旅行回来后一周才分享照片，不暴露实时位置。",
+                        tips: "💡 分享时间管理：即时分享（低风险内容）→ 延迟1-3天（中等风险）→ 延迟1周+（高风险内容）"
+                    },
+                    {
+                        text: "控制分享频率和质量：少而精的分享比频繁刷屏更得体。",
+                        explanation: "分享质量影响个人形象。精选内容，控制频率，维护网络形象。",
+                        firstPerson: "我每月只发2-3条朋友圈，但每条都精心准备，效果很好。",
+                        tips: "💡 分享频率建议：普通人每周1-2条，专业人士每月2-4条，特殊时期（旅行等）适度增加"
+                    }
+                ]
+            },
+            {
+                id: 69,
+                category: "心态建设",
+                question: "如何建立健康的自我价值感，不依赖于他人的认可？",
+                options: [
+                    {
+                        text: "建立内在评价体系：列出你自己的价值观和成功标准。",
+                        explanation: "用自己设定的标准评价自己，而非他人标准。内在标准稳定且可控。",
+                        firstPerson: "我写下了'我的成功标准'：健康、成长、有意义的关系、对社会有贡献。",
+                        tips: "💡 内在评价体系：定义你的价值观 → 设定个人目标 → 建立评价标准 → 定期自我评估"
+                    },
+                    {
+                        text: "记录自己的成就：无论多小，都记录下来，定期回顾。",
+                        explanation: "视觉化自己的进步和成就。积累证据，对抗自我怀疑。",
+                        firstPerson: "我有一个'成就笔记'，记录每天的小成就，每周回顾时很有力量。",
+                        tips: "💡 成就记录：每天3件小成就，每周1件中成就，每月1件大成就，定期回顾"
+                    },
+                    {
+                        text: "区分反馈和定义：他人反馈是信息，不是对你的定义。",
+                        explanation: "将反馈视为改进建议，而非人格评判。你可以选择接受哪些，拒绝哪些。",
+                        firstPerson: "我现在把批评看作'关于我行为的信息'，而不是'关于我人格的判决'。",
+                        tips: "💡 反馈处理：接受事实部分 → 分析是否合理 → 决定是否采纳 → 保持自我定义权"
+                    },
+                    {
+                        text: "练习自我肯定：每天对自己说积极肯定语，哪怕开始不相信。",
+                        explanation: "重复能改变思维模式。积极的自我对话能逐渐重塑自我认知。",
+                        firstPerson: "我每天早上面对镜子说三句肯定语，坚持了三个月，真的变自信了。",
+                        tips: "💡 自我肯定语原则：现在时、积极、具体、可信、情感投入"
+                    }
+                ]
+            },
+            {
+                id: 70,
+                category: "基础社交",
+                question: "如何让闲聊更有深度，避免停留在表面话题？",
+                options: [
+                    {
+                        text: "提出开放式问题：'你对XX有什么感受？' 而非'你喜欢XX吗？'",
+                        explanation: "开放式问题邀请深入分享。感受类问题比事实类问题更容易引发深度对话。",
+                        firstPerson: "我会问'这次经历给你带来什么改变？' 而不是'好玩吗？'",
+                        tips: "💡 深度问题公式：什么（事实）→ 如何（过程）→ 为什么（原因）→ 感受（情感）→ 意义（影响）"
+                    },
+                    {
+                        text: "分享个人见解而非事实：'我觉得这部电影有意思的地方是...'",
+                        explanation: "见解邀请回应和讨论。分享你的思考，鼓励对方也分享TA的思考。",
+                        firstPerson: "我会先分享我的看法，然后问'你怎么看？' 这样对话就深入了。",
+                        tips: "💡 深度对话启动：分享观点 → 询问看法 → 探讨差异 → 寻找共鸣"
+                    },
+                    {
+                        text: "关注对方话语中的情感词：'你刚才说到很兴奋，能多说说吗？'",
+                        explanation: "情感是深度的入口。关注对方表达中的情绪词汇，深入探索。",
+                        firstPerson: "我会注意对方话里的情绪词，然后追问，这样很容易进入深度对话。",
+                        tips: "💡 情感追踪：注意情绪词 → 确认情绪 → 探索原因 → 表达共情 → 深入交流"
+                    },
+                    {
+                        text: "适当自我暴露：先分享一些个人经历或感受，鼓励对方也分享。",
+                        explanation: "信任引发信任。适度的自我暴露创造安全氛围，鼓励对方也打开心扉。",
+                        firstPerson: "我会先分享一个我的小故事，然后对方通常也愿意分享类似经历。",
+                        tips: "💡 自我暴露梯度：兴趣爱好 → 观点态度 → 个人经历 → 情感感受 → 脆弱秘密"
+                    }
+                ]
+            },
+            {
+                id: 71,
+                category: "职场沟通",
+                question: "如何有效处理客户投诉，既解决问题又维护关系？",
+                options: [
+                    {
+                        text: "先处理情绪再处理问题：'很抱歉给您带来不好的体验，我完全理解您的心情。'",
+                        explanation: "情绪平复是问题解决的前提。充分共情，让客户感到被理解。",
+                        firstPerson: "我会先花时间倾听和共情，等客户情绪平稳后再谈解决方案。",
+                        tips: "💡 投诉处理步骤：倾听 → 共情 → 道歉 → 分析 → 解决 → 跟进 → 预防"
+                    },
+                    {
+                        text: "不辩解，专注解决：即使不是你的错，也不辩解，专注如何帮助客户。",
+                        explanation: "辩解只会激化矛盾。客户需要的是解决问题，而不是责任划分。",
+                        firstPerson: "我从不说'这不是我们的责任'，而是说'让我看看怎么帮您解决'。",
+                        tips: "💡 投诉响应原则：不防御、不推诿、不承诺做不到的、快速行动、持续沟通"
+                    },
+                    {
+                        text: "提供补偿方案：'为了弥补，我们可以提供XX补偿，您看可以吗？'",
+                        explanation: "适当的补偿能修复关系。根据问题严重程度提供相匹配的补偿。",
+                        firstPerson: "我会根据情况提供折扣、赠品、延长服务等补偿，并让客户选择。",
+                        tips: "💡 补偿方案设计：匹配问题严重性、给客户选择权、执行简单快速、超出一点预期"
+                    },
+                    {
+                        text: "将投诉转化为改进机会：记录投诉原因，内部讨论如何避免再次发生。",
+                        explanation: "投诉是宝贵的反馈。系统化处理投诉，将其转化为产品/服务改进的机会。",
+                        firstPerson: "每个投诉我都会记录分析，并在团队中分享，避免同样问题再现。",
+                        tips: "💡 投诉价值挖掘：记录分析 → 识别模式 → 制定改进 → 实施改变 → 跟踪效果"
+                    }
+                ]
+            },
+            {
+                id: 72,
+                category: "自我保护",
+                question: "如何应对'道德绑架'——别人用责任、情感等迫使你做不愿意的事？",
+                options: [
+                    {
+                        text: "区分责任和情感：'这是我的责任吗？还是只是对方的情感需求？'",
+                        explanation: "清晰界定责任边界。不是所有情感需求都是你的责任。",
+                        firstPerson: "我会问自己：'这真的是我的责任，还是对方在情感绑架我？'",
+                        tips: "💡 责任测试：法律/契约责任？道德责任？情感偏好？明确边界才能清晰回应"
+                    },
+                    {
+                        text: "用'I语言'表达边界：'我理解你的需要，但我不能做这个，因为...'",
+                        explanation: "表达理解和坚持边界不冲突。清晰、坚定但不带攻击性地表达界限。",
+                        firstPerson: "我会说'我理解你很需要帮助，但我现在没法做这个'，然后保持平静。",
+                        tips: "💡 拒绝道德绑架：承认对方感受 + 清晰表达拒绝 + 简单解释（可选） + 保持坚定"
+                    },
+                    {
+                        text: "反问澄清：'如果我不这样做，就意味着我不够好吗？'",
+                        explanation: "将隐含的道德评判显性化。当绑架逻辑被说出来，往往就站不住脚了。",
+                        firstPerson: "我会问'你的意思是，如果我不做这个，就是坏人吗？' 对方通常会否认。",
+                        tips: "💡 绑架逻辑显性化：让隐含假设浮出水面 → 检验其合理性 → 打破情感要挟"
+                    },
+                    {
+                        text: "准备应对策略：对常见的绑架场景提前准备回应话术。",
+                        explanation: "提前准备减少临场压力。针对你常遇到的绑架类型，准备标准回应。",
+                        firstPerson: "我对付'不孝'绑架准备了话术：'爱有不同的表达方式，我的方式是...'",
+                        tips: "💡 常见道德绑架场景：亲情绑架、友情绑架、集体绑架、弱势群体绑架，分别准备回应"
+                    }
+                ]
+            },
+            {
+                id: 73,
+                category: "深度社交",
+                question: "如何建立'高质量弱连接'——那些不常联系但能提供有价值信息和机会的关系？",
+                options: [
+                    {
+                        text: "定期低强度互动：点赞、评论、分享相关内容，保持基本连接。",
+                        explanation: "弱连接不需要深度交流。定期低强度互动足以维持关系活性。",
+                        firstPerson: "我会每季度给弱连接的朋友点赞或评论，保持基本的存在感。",
+                        tips: "💡 弱连接维护：每季度一次低强度互动，每年一次简短问候，有相关内容时分享给对方"
+                    },
+                    {
+                        text: "提供价值先行：分享对方可能感兴趣的信息、资源、机会。",
+                        explanation: "弱连接的价值在于信息交换。主动提供价值，对方更可能回馈。",
+                        firstPerson: "看到适合对方的信息，我会转发过去，并附上简单说明。",
+                        tips: "💡 弱连接价值公式：了解对方需求 → 筛选相关信息 → 简洁分享 → 不期待立即回报"
+                    },
+                    {
+                        text: "明确关系性质：不期待像亲密朋友那样频繁互动，接受低频率。",
+                        explanation: "正确期待减少失望。弱连接就是低频高价值的，不要用亲密朋友标准要求。",
+                        firstPerson: "我接受弱连接可能一年才联系一次，但这不影响关系的价值。",
+                        tips: "💡 关系类型认知：强连接（高频深度）、中连接（中频中度）、弱连接（低频浅度但广博）"
+                    },
+                    {
+                        text: "需要时礼貌直接：'好久不见，有个专业问题想请教，方便给些建议吗？'",
+                        explanation: "弱连接适合就专业问题请教。礼貌直接，对方可以选择是否及如何回应。",
+                        firstPerson: "我会直接说想请教什么，并表明理解对方可能很忙，给TA选择权。",
+                        tips: "💡 向弱连接求助：礼貌问候 + 明确请求 + 显示尊重 + 给予选择 + 表达感谢"
+                    }
+                ]
+            },
+            {
+                id: 74,
+                category: "特殊场合",
+                question: "如何在葬礼、医院等沉重场合表达慰问和支持？",
+                options: [
+                    {
+                        text: "简单而真诚：'节哀顺变''保重身体' 比长篇大论更有力量。",
+                        explanation: "沉重场合语言越简单越好。真诚的短句比复杂的安慰更有安抚力。",
+                        firstPerson: "在这种场合，我就简单说'请节哀''多保重'，然后安静陪伴。",
+                        tips: "💡 沉重场合慰问原则：语言简洁、情感真诚、行动具体、陪伴有力"
+                    },
+                    {
+                        text: "提供具体帮助：'我来帮忙安排交通''这几天我来送饭'。",
+                        explanation: "具体行动比抽象安慰更有用。在困难时期，实际帮助最珍贵。",
+                        firstPerson: "我会提供很具体的帮助，比如'明天我来接孩子放学'，这样最实用。",
+                        tips: "💡 慰问行动清单：处理杂务、照顾家人、准备餐食、协助安排、提供交通"
+                    },
+                    {
+                        text: "避免说'我理解你的感受'：除非有完全相同经历，否则这种理解是虚假的。",
+                        explanation: "每个人的痛苦都是独特的。承认无法完全理解比声称理解更真诚。",
+                        firstPerson: "我会说'我无法想象你有多痛苦，但我会在这里支持你'。",
+                        tips: "💡 沉重场合忌语：'我理解'（除非真理解）、'时间会治愈一切'、'这是好事'（如老人长寿而终）"
+                    },
+                    {
+                        text: "持续关注而非一次慰问：困难时期很长，定期关心比一次慰问更重要。",
+                        explanation: "悲痛是持续的过程。在大家逐渐遗忘时，你的持续关心特别珍贵。",
+                        firstPerson: "我会在事件发生后几周、几个月后再次联系，询问近况和需要。",
+                        tips: "💡 持续关心时间点：立即慰问 → 一周后关心 → 一月后跟进 → 特殊日子（忌日、节日）问候"
+                    }
+                ]
+            },
+            {
+                id: 75,
+                category: "心态建设",
+                question: "如何克服'冒名顶替综合征'——感觉自己不配得到成就，担心被揭穿？",
+                options: [
+                    {
+                        text: "收集正面反馈：建立一个'夸夸文件'，收集他人的肯定和赞美。",
+                        explanation: "用客观证据对抗主观感受。当怀疑自己时，回顾这些真实反馈。",
+                        firstPerson: "我有一个文件夹专门存放客户的感谢信、领导的表扬邮件，很有用。",
+                        tips: "💡 证据收集法：保存正面评价、记录成功案例、量化成就数据、定期回顾"
+                    },
+                    {
+                        text: "认知重构：'如果我是冒牌货，为什么我能持续取得这些成果？'",
+                        explanation: "用逻辑挑战非理性信念。真正的冒牌货无法持续成功。",
+                        firstPerson: "我会问自己：'如果我真这么差，为什么客户还会续约？为什么领导还会提拔我？'",
+                        tips: "💡 理性挑战：列出成就 → 分析原因 → 寻找模式 → 得出'我确实有能力'的结论"
+                    },
+                    {
+                        text: "接受'足够好'而非完美：'我不需要完美，只需要足够好来完成工作。'",
+                        explanation: "完美主义是冒名顶替综合征的温床。接受'足够好'的标准。",
+                        firstPerson: "我告诉自己：'80分就够了，不需要100分，完成比完美重要。'",
+                        tips: "💡 足够好原则：设定合理标准、接受不完美、重视进步而非完美、庆祝小成功"
+                    },
+                    {
+                        text: "分享感受发现普遍性：和信任的人交流，发现很多人有同样感受。",
+                        explanation: "打破孤立感。当你发现很多成功人士也有同样感受，症状就会减轻。",
+                        firstPerson: "我和 mentor 聊了这个感受，发现她也有，顿时感觉好多了。",
+                        tips: "💡 普遍化练习：调查发现70%的人曾有冒名顶替感 → 这不是你个人的问题 → 这是成功者的常见体验"
+                    }
+                ]
+            },
+            {
+                id: 76,
+                category: "基础社交",
+                question: "如何培养幽默感，让社交更轻松愉快？",
+                options: [
+                    {
+                        text: "观察生活中的荒诞：注意日常生活中的矛盾、反差和有趣细节。",
+                        explanation: "幽默源于观察。培养发现生活中幽默元素的眼睛，是幽默感的基础。",
+                        firstPerson: "我开始记录生活中好笑的小事，慢慢就更容易发现和分享幽默了。",
+                        tips: "💡 幽默素材来源：日常观察、自身糗事、温和的调侃、巧妙的比喻、适度的夸张"
+                    },
+                    {
+                        text: "从自嘲开始：适度拿自己开玩笑，安全且容易引发共鸣。",
+                        explanation: "自嘲是最安全的幽默形式。拿自己开玩笑不伤害他人，还显得亲切。",
+                        firstPerson: "我会讲一些自己的小糗事，大家一笑，气氛就轻松了。",
+                        tips: "💡 自嘲原则：小缺点而非大缺陷、已经解决的问题、普遍的经历、能引发共鸣"
+                    },
+                    {
+                        text: "学习幽默结构：设置预期然后打破、巧用比喻、创造意外联系等。",
+                        explanation: "幽默有技巧可学。了解常见幽默结构，练习创造幽默表达。",
+                        firstPerson: "我学了一些喜剧技巧，比如'反转预期'，真的很有用。",
+                        tips: "💡 幽默技巧：预期违背、类比隐喻、双关语、节奏控制、表情配合"
+                    },
+                    {
+                        text: "注意场合和对象：确保幽默适合当下场合和对方文化背景。",
+                        explanation: "幽默的边界很重要。不当的幽默可能冒犯他人，破坏关系。",
+                        firstPerson: "我会先观察场合和对象，确保幽默内容安全无害。",
+                        tips: "💡 幽默安全清单：不涉及敏感话题、不针对他人缺陷、不冒犯文化宗教、不过度频繁"
+                    }
+                ]
+            },
+            {
+                id: 77,
+                category: "职场沟通",
+                question: "如何优雅地离职，保持与前公司和同事的良好关系？",
+                options: [
+                    {
+                        text: "提前正式通知：书面辞职信，给足交接时间，表达感谢。",
+                        explanation: "专业的态度为离职定调。正式、提前、充分的沟通显示职业素养。",
+                        firstPerson: "我会提前一个月书面辞职，并详细规划交接，感谢公司和领导。",
+                        tips: "💡 辞职沟通：正式书面信 → 面谈解释 → 充分交接 → 感谢所有人 → 保持联系"
+                    },
+                    {
+                        text: "不抱怨不指责：即使有不愉快，离职时也只说正面或中性的话。",
+                        explanation: "离职时的言行影响未来背书。保持积极或中性，不烧桥梁。",
+                        firstPerson: "即使有不愉快，我也只说'寻求新发展'，不抱怨任何人。",
+                        tips: "💡 离职话术：寻求成长机会、个人发展规划、家庭原因、地理位置等中性理由"
+                    },
+                    {
+                        text: "认真完成交接：详细文档、培训接替者、留下联系方式以便咨询。",
+                        explanation: "专业的交接是离职的完美句号。体现责任感，为未来关系打下基础。",
+                        firstPerson: "我会制作详细的交接文档，并愿意在新工作开始后接受简短咨询。",
+                        tips: "💡 交接清单：工作文档、联系人清单、项目进度、待办事项、经验教训"
+                    },
+                    {
+                        text: "保持适度联系：离职后偶尔联系前同事，点赞评论，节日问候。",
+                        explanation: "前同事是重要的人脉。适度保持联系，维持良好关系。",
+                        firstPerson: "我离职后会每季度给前同事发个问候，偶尔点赞朋友圈。",
+                        tips: "💡 离职后联系：离职初期适度咨询 → 节日问候 → 工作纪念日问候 → 有相关资源时分享"
+                    }
+                ]
+            },
+            {
+                id: 78,
+                category: "自我保护",
+                question: "如何识别并应对'煤气灯操控'——对方让你怀疑自己的记忆、感知和理智？",
+                options: [
+                    {
+                        text: "记录事实：对话后立即写下关键内容，保留证据。",
+                        explanation: "书面记录对抗记忆扭曲。当对方否认时，你有客观证据。",
+                        firstPerson: "重要对话后我会立即写下来，包括时间、地点、内容。",
+                        tips: "💡 反操控记录：对话内容、对方承诺、事实证据、时间线、证人信息"
+                    },
+                    {
+                        text: "信任自己的感受：'如果我感觉被操纵，很可能就是被操纵。'",
+                        explanation: "直觉是重要的警报系统。如果你持续感到困惑、怀疑自己，很可能就是操控。",
+                        firstPerson: "现在我相信，如果我持续感到自己在'发疯'，那可能是对方在让我发疯。",
+                        tips: "💡 煤气灯信号：持续自我怀疑、为对方行为找借口、感觉'要疯了'、害怕表达想法"
+                    },
+                    {
+                        text: "寻求外部验证：向信任的朋友描述情况，获得客观视角。",
+                        explanation: "外部视角打破孤立和扭曲。他人能帮你看到被忽略的模式。",
+                        firstPerson: "我会向最理智的朋友描述互动细节，问TA的感受和看法。",
+                        tips: "💡 外部验证选择：理性朋友、专业人士、支持团体、有类似经历的人"
+                    },
+                    {
+                        text: "设立严格边界或离开：对于严重的操控，物理离开可能是唯一选择。",
+                        explanation: "有些操控者不会改变。保护自己最重要，必要时彻底离开。",
+                        firstPerson: "如果识别出严重煤气灯操控，我会果断离开，不试图'修复'对方。",
+                        tips: "💡 离开策略：安全计划、经济独立、支持系统、法律咨询（如需）、彻底断绝联系"
+                    }
+                ]
+            },
+            {
+                id: 79,
+                category: "深度社交",
+                question: "如何建立'成长型友谊'——互相促进、共同进步的朋友关系？",
+                options: [
+                    {
+                        text: "定期分享学习和成长：'我最近学到了XX，对你可能有启发。'",
+                        explanation: "主动分享成长，鼓励对方也分享。将友谊建立在互相促进的基础上。",
+                        firstPerson: "我会定期和朋友分享我读的好书、学的新技能，他们也一样。",
+                        tips: "💡 成长分享会：每月一次成长分享、季度学习目标互查、年度成就回顾、资源交换"
+                    },
+                    {
+                        text: "诚实给予建设性反馈：在信任基础上，互相提供改善建议。",
+                        explanation: "真正的朋友敢于说真话。在充分尊重和关爱的前提下，提供有助成长的反馈。",
+                        firstPerson: "我和最好的朋友约定：可以随时给对方建设性反馈，只要出于关爱。",
+                        tips: "💡 朋友反馈原则：先请求许可、聚焦行为而非人格、提供具体例子、平衡正负面、表达支持"
+                    },
+                    {
+                        text: "共同设定成长目标：一起学习新技能、培养新习惯、完成挑战。",
+                        explanation: "共同目标创造共同成长。一起学习或挑战，友谊在进步中深化。",
+                        firstPerson: "我和朋友一起报名了课程，每周讨论学习进度，效果很好。",
+                        tips: "💡 共同成长项目：学习课程、健身挑战、读书小组、技能交换、创意项目"
+                    },
+                    {
+                        text: "庆祝彼此的进步：真诚为对方的成长高兴，不嫉妒不比较。",
+                        explanation: "成长型友谊的核心是互相成就。真心为朋友的成功高兴，友谊才能健康持久。",
+                        firstPerson: "我练习真心为朋友的成功喝彩，即使我自己还没达到那个水平。",
+                        tips: "💡 庆祝进步：及时祝贺、具体赞美、学习对方优点、将对方成功视为可能性而非威胁"
+                    }
+                ]
+            },
+            {
+                id: 80,
+                category: "特殊场合",
+                question: "如何在跨文化社交中避免冒犯，展现尊重和理解？",
+                options: [
+                    {
+                        text: "提前了解基本文化禁忌：饮食、问候、礼物、话题等禁忌。",
+                        explanation: "基础研究避免严重冒犯。了解对方文化中最重要、最敏感的部分。",
+                        firstPerson: "和不同文化背景的人交往前，我会花一小时了解基本禁忌。",
+                        tips: "💡 跨文化研究重点：宗教禁忌、饮食限制、问候方式、礼物习俗、敏感历史"
+                    },
+                    {
+                        text: "观察模仿：注意对方如何行为，适度模仿显示尊重和适应意愿。",
+                        explanation: "观察是最安全的学习方式。注意对方的社交习惯，适度调整自己的行为。",
+                        firstPerson: "我会观察对方如何问候、如何用餐、如何交谈，然后调整自己。",
+                        tips: "💡 跨文化观察：身体距离、眼神接触、谈话音量、时间观念、礼仪细节"
+                    },
+                    {
+                        text: "谦虚提问：'在您的文化中，这种情况通常如何处理？'",
+                        explanation: "谦虚询问显示尊重和学习的诚意。对方通常乐意分享自己的文化。",
+                        firstPerson: "我会直接问'在你们国家，送礼有什么需要注意的吗？'",
+                        tips: "💡 跨文化提问技巧：先承认自己的不了解、表达学习意愿、聚焦具体情境、感谢分享"
+                    },
+                    {
+                        text: "接受误解并道歉：如果无意冒犯，真诚道歉并解释文化差异。",
+                        explanation: "跨文化误解难免发生。真诚道歉、解释文化差异，通常能修复关系。",
+                        firstPerson: "如果我无意冒犯，我会说'抱歉，在我的文化中这表示XX，我了解您的文化不同了'。",
+                        tips: "💡 跨文化道歉：立即道歉、解释文化背景、表达尊重对方文化、承诺以后注意"
+                    }
+                ]
+            }
+        ];
+        
+        // 状态管理
+        let currentScenarioIndex = 0;
+        let selectedOptionIndex = -1;
+        const totalScenarios = 80; // 总场景数
+        
+        // DOM元素
+        const questionNumberElement = document.getElementById('question-number');
+        const categoryBadgeElement = document.getElementById('category-badge');
+        const questionTextElement = document.getElementById('question-text');
+        const optionsContainer = document.getElementById('options-container');
+        const explanationElement = document.getElementById('explanation');
+        const explanationContentElement = document.getElementById('explanation-content');
+        const firstPersonExplanationElement = document.getElementById('first-person-explanation');
+        const tipsBoxElement = document.getElementById('tips-box');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        const progressBar = document.getElementById('progress-bar');
+        const progressText = document.getElementById('progress-text');
+        const questionCard = document.getElementById('question-card');
+        const graduationContainer = document.getElementById('graduation-container');
+        const graduationContent = document.getElementById('graduation-content');
+        
+        // 初始化
+        function init() {
+            // 加载第一个场景
+            loadScenario(currentScenarioIndex);
+            updateProgress();
+            
+            // 事件监听
+            prevBtn.addEventListener('click', goToPrevScenario);
+            nextBtn.addEventListener('click', goToNextScenario);
+            
+            // 添加动态效果监听
+            setupAnimations();
+        }
+        
+        // 加载场景
+        function loadScenario(index) {
+            // 使用循环的场景数据（实际使用时替换为完整数据）
+            const scenarioIndex = index % scenarios.length;
+            const scenario = scenarios[scenarioIndex];
+            
+            // 更新场景信息
+            questionNumberElement.textContent = index + 1;
+            categoryBadgeElement.textContent = scenario.category;
+            questionTextElement.textContent = scenario.question;
+            
+            // 清除之前的选项
+            optionsContainer.innerHTML = '';
+            explanationElement.style.display = 'none';
+            selectedOptionIndex = -1;
+            nextBtn.disabled = true;
+            
+            // 生成选项
+            scenario.options.forEach((option, optionIndex) => {
+                const optionElement = document.createElement('div');
+                optionElement.className = 'option';
+                optionElement.dataset.optionIndex = optionIndex;
+                
+                optionElement.innerHTML = `
+                    <div class="option-label">${String.fromCharCode(65 + optionIndex)}</div>
+                    <div class="option-text">${option.text}</div>
+                `;
+                
+                // 添加点击效果
+                optionElement.addEventListener('click', () => {
+                    selectOption(optionElement, optionIndex, option);
+                });
+                
+                optionsContainer.appendChild(optionElement);
+            });
+            
+            // 更新导航按钮状态
+            prevBtn.disabled = index === 0;
+            
+            // 如果是最后一题，更改按钮文字
+            if (index === totalScenarios - 1) {
+                nextBtn.innerHTML = '完成学习 <i class="fas fa-graduation-cap"></i>';
+                nextBtn.classList.remove('btn-next');
+                nextBtn.classList.add('btn-finish');
+            } else {
+                nextBtn.innerHTML = '下一题 <i class="fas fa-arrow-right"></i>';
+                nextBtn.classList.remove('btn-finish');
+                nextBtn.classList.add('btn-next');
+            }
+        }
+        
+        // 选择选项
+        function selectOption(optionElement, optionIndex, option) {
+            // 清除之前的选择
+            document.querySelectorAll('.option').forEach(opt => {
+                opt.classList.remove('selected');
+                const label = opt.querySelector('.option-label');
+                label.style.backgroundColor = '#E8E8E8';
+                label.style.color = '#888';
+            });
+            
+            // 设置当前选择
+            optionElement.classList.add('selected');
+            selectedOptionIndex = optionIndex;
+            
+            // 显示解析
+            showExplanation(option);
+            
+            // 启用下一题按钮
+            nextBtn.disabled = false;
+        }
+        
+        // 显示解析
+        function showExplanation(option) {
+            explanationContentElement.textContent = option.explanation;
+            firstPersonExplanationElement.textContent = option.firstPerson;
+            tipsBoxElement.innerHTML = option.tips;
+            explanationElement.style.display = 'block';
+            
+            // 添加显示动画
+            explanationElement.classList.remove('animate__animated', 'animate__fadeIn');
+            void explanationElement.offsetWidth; // 触发重绘
+            explanationElement.classList.add('animate__animated', 'animate__fadeIn');
+        }
+        
+        // 前往上一个场景
+        function goToPrevScenario() {
+            if (currentScenarioIndex > 0) {
+                currentScenarioIndex--;
+                loadScenario(currentScenarioIndex);
+                updateProgress();
+                
+                // 添加页面切换动画
+                animatePageTransition('left');
+            }
+        }
+        
+        // 前往下一个场景
+        function goToNextScenario() {
+            if (currentScenarioIndex < totalScenarios - 1) {
+                currentScenarioIndex++;
+                loadScenario(currentScenarioIndex);
+                updateProgress();
+                
+                // 添加页面切换动画
+                animatePageTransition('right');
+            } else {
+                // 如果是最后一题，完成学习
+                completeLearning();
+            }
+        }
+        
+        // 页面切换动画
+        function animatePageTransition(direction) {
+            questionCard.classList.remove('animate__animated', 'animate__fadeInLeft', 'animate__fadeInRight');
+            void questionCard.offsetWidth; // 触发重绘
+            
+            if (direction === 'left') {
+                questionCard.classList.add('animate__animated', 'animate__fadeInLeft');
+            } else {
+                questionCard.classList.add('animate__animated', 'animate__fadeInRight');
+            }
+        }
+        
+        // 更新进度
+        function updateProgress() {
+            const progressPercentage = ((currentScenarioIndex + 1) / totalScenarios) * 100;
+            progressBar.style.width = `${progressPercentage}%`;
+            progressText.textContent = `${currentScenarioIndex + 1}/${totalScenarios}`;
+        }
+        
+        // 完成学习
+        function completeLearning() {
+            // 显示毕业页面
+            showGraduationPage();
+        }
+        
+        // 显示毕业页面
+        function showGraduationPage() {
+            questionCard.style.display = 'none';
+            graduationContainer.style.display = 'block';
+            
+            // 生成毕业页面内容
+            generateGraduationContent();
+        }
+        
+        // 生成毕业页面内容
+        function generateGraduationContent() {
+            graduationContent.innerHTML = `
+                <h3 style="color: var(--dark); font-size: 1.8rem; margin: 40px 0 20px; text-align: center;">🎯 实战演练场</h3>
+                <p style="text-align: center; font-size: 1.2rem; margin-bottom: 30px; color: #7A7A9E;">随机抽取已学场景，试试不看选项自己回答！</p>
+                
+                <div style="background-color: var(--light); padding: 25px; border-radius: 20px; margin-bottom: 30px;">
+                    <h4 style="color: var(--dark); margin-bottom: 15px;">📝 随机挑战题</h4>
+                    <p id="random-question" style="font-size: 1.3rem; line-height: 1.6; padding: 20px; background-color: white; border-radius: 15px; border-left: 8px solid var(--primary);"></p>
+                    
+                    <textarea id="user-answer" placeholder="在这里写下你的回答..." style="width: 100%; min-height: 120px; margin-top: 20px; padding: 15px; border: 3px solid var(--info); border-radius: 15px; font-size: 1.1rem; resize: vertical;"></textarea>
+                    
+                    <div style="display: flex; gap: 15px; margin-top: 20px;">
+                        <button id="new-random-btn" class="btn" style="background-color: var(--info);">
+                            <i class="fas fa-random"></i> 换一题
+                        </button>
+                        <button id="show-answer-btn" class="btn" style="background-color: var(--primary);">
+                            <i class="fas fa-eye"></i> 查看参考答案
+                        </button>
+                    </div>
+                    
+                    <div id="answer-display" style="display: none; margin-top: 25px; padding: 20px; background-color: white; border-radius: 15px; border-left: 8px solid var(--success);">
+                        <h5 style="color: var(--dark); margin-bottom: 10px;">💡 参考答案</h5>
+                        <p id="reference-answer" style="font-size: 1.1rem; line-height: 1.6;"></p>
+                    </div>
+                </div>
+                
+                <h3 style="color: var(--dark); font-size: 1.8rem; margin: 40px 0 20px; text-align: center;">🧰 常用话术工具箱</h3>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; margin-bottom: 40px;">
+                    <div style="background-color: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-top: 8px solid var(--primary);">
+                        <h4 style="color: var(--primary); margin-bottom: 15px;">🙅 委婉拒绝三部曲</h4>
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">1. 先肯定/感谢对方</li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">2. 说明自己的限制/难处</li>
+                            <li style="padding: 10px 0;">3. 提供替代方案（可选）</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-top: 8px solid var(--secondary);">
+                        <h4 style="color: var(--secondary); margin-bottom: 15px;">🙋 请求帮助不卑微</h4>
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">"想请教一下..."（平等尊重）</li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">"方便的时候可以...吗？"（给予选择权）</li>
+                            <li style="padding: 10px 0;">"有个小问题需要你指点"（降低对方压力）</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-top: 8px solid var(--accent);">
+                        <h4 style="color: var(--accent); margin-bottom: 15px;">💬 表达不同意见</h4>
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">"我理解你的想法，同时..."（先肯定）</li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">"从另一个角度考虑..."（转换视角）</li>
+                            <li style="padding: 10px 0;">"我有个不太成熟的想法..."（谦虚开场）</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-top: 8px solid var(--success);">
+                        <h4 style="color: var(--success); margin-bottom: 15px;">😊 夸人夸到心坎里</h4>
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">夸细节不夸整体</li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">夸后天努力不夸先天条件</li>
+                            <li style="padding: 10px 0;">夸对方期待被夸的点</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-top: 8px solid var(--info);">
+                        <h4 style="color: var(--info); margin-bottom: 15px;">🤝 社交开场白模板</h4>
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">"最近在忙什么？"（通用版）</li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">"看你朋友圈的XX，真有意思！"（观察版）</li>
+                            <li style="padding: 10px 0;">"上次你说的XX后来怎么样了？"（延续版）</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: white; padding: 25px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border-top: 8px solid #FFB6C1;">
+                        <h4 style="color: #FFB6C1; margin-bottom: 15px;">🛡️ 防套话三招</h4>
+                        <ul style="list-style-type: none; padding-left: 0;">
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">反问法："你为什么这么问？"</li>
+                            <li style="padding: 10px 0; border-bottom: 1px solid #f1f1f1;">模糊法："大家都差不多吧"</li>
+                            <li style="padding: 10px 0;">转移法："我突然想起来还要..."</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 40px;">
+                    <button id="restart-learning-btn" class="btn" style="background-color: var(--primary); padding: 18px 40px; font-size: 1.2rem;">
+                        <i class="fas fa-redo"></i> 重新学习所有场景
+                    </button>
+                </div>
+            `;
+            
+            // 设置毕业页面事件
+            setupGraduationEvents();
+            
+            // 生成第一个随机问题
+            generateRandomQuestion();
+        }
+        
+        // 设置毕业页面事件
+        function setupGraduationEvents() {
+            // 新随机问题按钮
+            document.getElementById('new-random-btn')?.addEventListener('click', generateRandomQuestion);
+            
+            // 显示答案按钮
+            document.getElementById('show-answer-btn')?.addEventListener('click', showReferenceAnswer);
+            
+            // 重新学习按钮
+            document.getElementById('restart-learning-btn')?.addEventListener('click', restartLearning);
+        }
+        
+        // 生成随机问题
+        function generateRandomQuestion() {
+            const randomIndex = Math.floor(Math.random() * scenarios.length);
+            const randomScenario = scenarios[randomIndex];
+            
+            document.getElementById('random-question').textContent = randomScenario.question;
+            document.getElementById('user-answer').value = '';
+            document.getElementById('answer-display').style.display = 'none';
+            
+            // 存储当前问题的参考答案
+            document.getElementById('random-question').dataset.scenarioIndex = randomIndex;
+        }
+        
+        // 显示参考答案
+        function showReferenceAnswer() {
+            const scenarioIndex = parseInt(document.getElementById('random-question').dataset.scenarioIndex);
+            const userAnswer = document.getElementById('user-answer').value.trim();
+            
+            if (!userAnswer) {
+                alert('请先写下你的回答，再查看参考答案哦！');
+                return;
+            }
+            
+            const scenario = scenarios[scenarioIndex];
+            // 随机选择一个参考答案
+            const randomOptionIndex = Math.floor(Math.random() * scenario.options.length);
+            const referenceAnswer = scenario.options[randomOptionIndex];
+            
+            document.getElementById('reference-answer').innerHTML = `
+                <p><strong>你的回答：</strong> ${userAnswer}</p>
+                <p><strong>参考答案：</strong> ${referenceAnswer.text}</p>
+                <p style="margin-top: 10px;"><strong>💡 为什么这样说好：</strong> ${referenceAnswer.explanation}</p>
+                <p style="margin-top: 10px; background-color: var(--light); padding: 10px; border-radius: 10px;">${referenceAnswer.firstPerson}</p>
+            `;
+            
+            document.getElementById('answer-display').style.display = 'block';
+        }
+        
+        // 重新学习
+        function restartLearning() {
+            currentScenarioIndex = 0;
+            selectedOptionIndex = -1;
+            
+            // 切换回学习页面
+            graduationContainer.style.display = 'none';
+            questionCard.style.display = 'block';
+            
+            // 重新加载第一个场景
+            loadScenario(currentScenarioIndex);
+            updateProgress();
+        }
+        
+        // 设置动画效果
+        function setupAnimations() {
+            // 为选项添加悬停效果
+            optionsContainer.addEventListener('mouseover', (e) => {
+                if (e.target.closest('.option')) {
+                    const option = e.target.closest('.option');
+                    if (!option.classList.contains('selected')) {
+                        option.style.transform = 'translateY(-5px) scale(1.01)';
+                    }
+                }
+            });
+            
+            optionsContainer.addEventListener('mouseout', (e) => {
+                if (e.target.closest('.option')) {
+                    const option = e.target.closest('.option');
+                    if (!option.classList.contains('selected')) {
+                        option.style.transform = 'translateY(0) scale(1)';
+                    }
+                }
+            });
+        }
+        
+        // 初始化应用
+        document.addEventListener('DOMContentLoaded', init);
+    </script>
+</body>
+</html>
